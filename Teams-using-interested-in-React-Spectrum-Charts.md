@@ -1,6 +1,6 @@
 | Team | Status | Notes |
 | --- | --- | --- |
-| Product Analytics | `Live` |  |
+| CJA - Product Analytics | `Live` |  |
 | Workfront | `In Progress` |  |
 | AEP | `Evaluating` |  |
 | AJO | `Evaluating` |  |
