@@ -298,7 +298,7 @@ Example: `['#FFF', 'DarkGoldenRod', '#00008B', 'rgb(150, 150, 150)']`
             <td>title</td>
             <td>string</td>
             <td>–</td>
-            <td>Sets the chart title.</td>
+            <td>Sets the chart title. If the Title component is used to define the chart title, that will overwrite this prop.</td>
         </tr>
         <tr>
             <td>width</td>
