@@ -1,0 +1,309 @@
+The `<Chart>` component is a [collection component](https://react-spectrum.adobe.com/react-stately/collections.html). This component renders the chart visualization based on the properties passed in, including all children.
+
+# Canvas vs. SVG
+
+Charts use Vega to draw the chart. Vega charts can be rendered as either `svg` or `canvas` elements. We recommend using `svg` in most situations. However, if you are plotting data on the order of 10K rows or more, you may want to switch to `canvas` as the renderer. Using `canvas` as the rendered does not add elements to the document for every shape in the visualization, unlike `svg`.
+
+```
+<Chart
+    data={data}
+    renderer="canvas"
+    description={chartDescription}
+    height={300}
+    width={500}
+    padding={32}
+    theme="light"
+>
+    <Line />
+</Chart>
+```
+
+# Handles
+
+Chart exposes two handles, `copy()` and `download()`. These are exposed so that you can call them from elsewhere in your application. These are accessed by passing a `ref` to `Chart` and calling them from `ref.current` (see examples below).
+
+## Copy
+
+The `copy()` function will copy the current visualization to the user's clipboard. Copy returns a promise so that you can handle the success/failure as needed.
+
+If attempts to copy to clipboard result in the promise rejecting and receiving this result: "Error occurred while writing to clipboard", then it is likely that writing to the clipboard is not permitted.
+
+### Example
+
+```
+const ref = useRef<ChartHandle>(null);
+
+const copy = () => {
+    ref.current?.copy().then(console.log, console.warn)
+}
+
+return (
+    <>
+        <Chart data={data} ref={ref}>
+            <Line />
+        </Chart>
+
+        <ActionButton onPress={copy}>Copy to clipboard</ActionButton>
+    </>
+)
+```
+
+## Download
+
+The `download()` function will download a PNG of the current visualization to the user's computer. Download returns a promise so that you can handle the success/failure as needed.
+
+### Example
+
+```
+const ref = useRef<ChartHandle>(null);
+
+const download = () => {
+    ref.current?.download().then(console.log, console.warn)
+}
+
+return (
+    <>
+        <Chart data={data} ref={ref}>
+            <Line />
+        </Chart>
+
+        <ActionButton onPress={download}>Download</ActionButton>
+    </>
+)
+```
+
+# Scales
+
+There are a handful of scales that can be used to differentiate marks in charts. These are:
+
+- `colors`
+- `lineTypes`
+- `lineWidths` (coming soon)
+- `opacities`
+- `symbolSizes` (coming soon)
+- `symbolShapes`
+
+These scales can be used on the mark components to divide the data into series for the chart. The most common scale used for dividing the data into series is `colors`.
+
+Example:
+
+```
+<Chart data={data}>
+	<Axis position='bottom' labelFormat='time' granularity='month' baseline />
+	<Axis position='left' grid title="Visitors" />
+	<Line metric="visitors" color="browser" />
+	<Legend position='top' title='Browser' />
+</Chart>
+```
+
+// TODO add line example image
+
+It is possible to divide the data using more than one scale and key. The following example will subdivide the data into series by every unique combination of `series` and `period`
+
+Example:
+
+This example sets the lineTypes scale to be `['dotted', 'solid']`. This means the first division will use be a `dotted` line and the second division will be a `solid` line. The line is divided into series using color and lineType. Each unique browser will be a different color and each unique version will be a different line type.
+
+```
+<Chart data={data} lineTypes={['dotted', 'solid']}>
+	<Axis position='bottom' labelFormat='time' granularity='day' baseline />
+	<Axis position='left' grid title="Events" />
+	<Line metric="events" color="browser" lineType="version" />
+	<Legend position='bottom' />
+</Chart>
+```
+
+## Repeating scales
+
+If there are more divisions than there are entries in a scale, then the entries will repeat the loop. For example, if there are 3 series (`['Windows', 'Mac', 'Linux']`) and only two colors (`['red', 'blue']`), then the color scale will start over with the third element (`'Windows' = 'red', 'Mac' = 'blue', 'Linux' = 'red'`).
+
+# Colors
+
+## 2D color scales
+
+It is also possible to define colors as a 2D scale (scale of scales). Two dimensional color scales are used when a given series is additionally subdivided. An example of this is using a dodged bar with a `subSeries`. Each series will use the scale for that series to set the color of each subdivision. Just like the color of the series repeats when the are more series than colors in the scale, the series scale will repeat when the number of sub series is greater than the number of colors in the series scale.
+
+## Supported colors
+
+A color scale can be defined as a color scheme name, an array of spectrum color names or an array of css colors. It is possible to mix spectrum color names and css colors in a single array.
+
+### Color scheme
+
+The color schemes are defined by spectrum **add external link to spectrum colors**. Research and careful consideration went into selecting these colors so that they are accessible and aesthetically pleasing. It is **highly** recommended to use the default spectrum color schemes.
+
+Categorical color schemes should be used for ordinal/categorical data. The diverging color schemes should be used for continuous/numerical data, especially when representing high vs. low.
+
+// TODO Add categorical color scale external image
+// TODO Add diverging color scale external image
+
+If a sequential scheme is needed, request to have the spectrum sequential color schemes added or submit a PR (haven't been prioritized yet).
+
+Available color schemes:
+
+- `categorical6`
+- `categorical12`
+- `categorical16`
+- `divergentOrangeYellowSeafoam5`
+- `divergentOrangeYellowSeafoam9`
+- `divergentOrangeYellowSeafoam15`
+- `divergentRedYellowBlue5`
+- `divergentRedYellowBlue9`
+- `divergentRedYellowBlue15`
+- `divergentRedBlue5`
+- `divergentRedBlue9`
+- `divergentRedBlue15`
+
+### Spectrum color names
+
+A color scale can be defined as an array of spectrum color names. Spectrum color names are responsive (excluding `static*` variants). This is great for when light and dark mode support is needed. The colors adjust so that they look ideal in both light and dark mode.
+
+Example: `['red-500', 'blue-600', 'celery-400']`
+
+### CSS colors
+
+A color scale can also be defined as an array of css colors. This method is the least desirable.
+
+Example: `['#FFF', 'DarkGoldenRod', '#00008B', 'rgb(150, 150, 150)']`
+
+# Props
+
+<table>
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>type</th>
+            <th>default</th>
+            <th>description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>children*</td>
+            <td>Axis | Group | Line | Bar | Legend</td>
+            <td>–</td>
+            <td>The elements that make up the chart.</td>
+        </tr>
+        <tr>
+            <td>data*</td>
+            <td>object[]</td>
+            <td>–</td>
+            <td>Data that needs to be plotted in the chart.</td>
+        </tr>
+        <tr>
+            <td>colors</td>
+            <td>Color | Color[]</td>
+            <td>'categorical12'</td>
+            <td>Defines the color scale used for coloring divisions (series). A single dimension color scale can be defined by supplying a ColorScheme or and array of CssColor | SpectrumColor[]</td>
+        </tr>
+        <tr>
+            <td>config</td>
+            <td>Config</td>
+            <td>–</td>
+            <td><a href="https://vega.github.io/vega/docs/config/">Vega config</a> object that sets the custom style of the chart. This config will be merged with the default spectrum config.</td>
+        </tr>
+        <tr>
+            <td>dataTestId</td>
+            <td>string</td>
+            <td>–</td>
+            <td>Adds a data-testid to the Chart component.</td>
+        </tr>
+        <tr>
+            <td>debug</td>
+            <td>boolean</td>
+            <td>false</td>
+            <td>Flag that will console.log useful information about the chart (ex the vega spec for the chart). Helpful for debugging your visualization.</br>DO NOT SHIP WITH DEBUG ENABLED</td>
+        </tr>
+        <tr>
+            <td>description</td>
+            <td>string</td>
+            <td>–</td>
+            <td>Chart description.</td>
+        </tr>
+        <tr>
+            <td>height</td>
+            <td>number</td>
+            <td>500</td>
+            <td>Chart height in pixels.</td>
+        </tr>
+        <tr>
+            <td>hiddenSeries</td>
+            <td>string[]</td>
+            <td>–</td>
+            <td>List of series names that should be hidden from the chart (controlled). This does not hide these series in the legend as well, only the chart. To hide series in the legend, use `hiddenEntries` in the `Legend` component.</td>
+        </tr>
+        <tr>
+            <td>highlightedSeries</td>
+            <td>string</td>
+            <td>–</td>
+            <td>The series that should be highlighted on the chart (controlled). This will not have an effect if `highlight` (uncontrolled) is enabled on a `Legend` somewhere in the chart.</td>
+        </tr>
+        <tr>
+            <td>lineTypes</td>
+            <td>('solid' | 'dashed' | 'dotted' | 'dotDash' | 'longDash' | 'twoDash' | number[])[]</td>
+            <td>['solid', 'dashed', 'dotted', 'dotDash', 'longDash', 'twoDash']</td>
+            <td>Defines the line type scale used for divisions (series).
+            <br/>
+            The default line types available are `solid`, `dashed` ([7, 4]), `dotted` ([2, 3]), `dotDash`([2, 3, 7, 4]), `longDash`([11, 4]), and `twoDash` ([5, 2, 11, 2]).
+            <br/>
+            Custom line types can be set by using the <a href="https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/stroke-dasharray">dash array format.</a></td>
+        </tr>
+        <tr>
+            <td>loading</td>
+            <td>boolean</td>
+            <td>false</td>
+            <td>Defines if the loading screen should be displayed instead of the visualization.</td>
+        </tr>
+        <tr>
+            <td>maxWidth</td>
+            <td>number</td>
+            <td>Infinity</td>
+            <td>Max width of the chart in pixels.</td>
+        </tr>
+        <tr>
+            <td>minWidth</td>
+            <td>number</td>
+            <td>100</td>
+            <td>Min width of the chart in pixels.</td>
+        </tr>
+        <tr>
+            <td>opacities</td>
+            <td>number[]</td>
+            <td>[1]</td>
+            <td>Defines the opacity scale used for divisions (series).
+            <br/>
+            The default opacities are dynamically calculated based on the number of unique values in the domain. For example, if the `opacity` on a bar is set on `version` and there are 3 unique versions in the data supplied, the default opacities scale will be [1, 0.67, 0.33]. If there were 4 unique versions, the the default opacities scale will be [1, 0.75, 0.5, 0.25]
+            <br/>
+            Default opacities scale equation: new Array(nDivisions).fill(0).map((d, i) => (nDivisions - i) / nDivisions)</td>
+        </tr>
+        <tr>
+            <td>padding</td>
+            <td>number | {left: number, top: number, right: number, bottom: number}</td>
+            <td>0</td>
+            <td>Chart padding. If a single number is provided, the padding around the chart will be that number on all sides. Supply and object to customize the padding by side.</td>
+        </tr>
+        <tr>
+            <td>renderer</td>
+            <td>'canvas' | 'svg'</td>
+            <td>'svg'</td>
+            <td>Sets if the chart should be rendered as an <a href="https://developer.mozilla.org/en-US/docs/Web/SVG">SVG</a> or as a <a href="https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API">canvas</a> element</td>
+        </tr>
+        <tr>
+            <td>theme</td>
+            <td>'light' | 'dark'</td>
+            <td>'light'</td>
+            <td>Sets the theme of the chart. This primarily sets colors to make sure everything is accessible.</td>
+        </tr>
+        <tr>
+            <td>title</td>
+            <td>string</td>
+            <td>–</td>
+            <td>Sets the chart title.</td>
+        </tr>
+        <tr>
+            <td>width</td>
+            <td>number | 'auto' | string // percentage format (/^\d+%$/)</td>
+            <td>'auto'</td>
+            <td>Chart width. Number will set the width in pixels. 'auto' will expand to fill the parent element. A percentage will take up a percentage of the parent element. Must be integer percentages.<br/>Note: 'auto' and '100%' are the same.</td>
+        </tr>
+    </tbody>
+</table>
