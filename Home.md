@@ -1,4 +1,4 @@
-## What is `react-spectrum-charts?
+## What is `react-spectrum-charts`?
 
 `react-spectrum-charts` is a declarative library for composing Spectrum visualizations in React. This charting library is built on top of the [Vega visualization library](https://vega.github.io/vega/). 
 
