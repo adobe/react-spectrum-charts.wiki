@@ -96,7 +96,8 @@ Example:
 </Chart>
 ```
 
-// TODO add line example image
+![line-chart_options_standard@2x_1649350993232](https://github.com/adobe/react-spectrum-charts/assets/29240999/e045dafb-9a6b-45ee-aa16-af8b00b6e5e4)
+
 
 It is possible to divide the data using more than one scale and key. The following example will subdivide the data into series by every unique combination of `series` and `period`
 
@@ -129,12 +130,12 @@ A color scale can be defined as a color scheme name, an array of spectrum color 
 
 ### Color scheme
 
-The color schemes are defined by spectrum **add external link to spectrum colors**. Research and careful consideration went into selecting these colors so that they are accessible and aesthetically pleasing. It is **highly** recommended to use the default spectrum color schemes.
+The color schemes are defined by [spectrum](https://spectrum.adobe.com/page/color-for-data-visualization/). Research and careful consideration went into selecting these colors so that they are accessible and aesthetically pleasing. It is **highly** recommended to use the default spectrum color schemes.
 
 Categorical color schemes should be used for ordinal/categorical data. The diverging color schemes should be used for continuous/numerical data, especially when representing high vs. low.
 
-// TODO Add categorical color scale external image
-// TODO Add diverging color scale external image
+![59c69201-d9ec-4c91-9ee4-8ad5b0777c4e](https://github.com/adobe/react-spectrum-charts/assets/29240999/16f4aef4-8442-41ca-8f5b-b31fa1a74157)
+![73578353-8726-4eba-b0b9-925937ffd871](https://github.com/adobe/react-spectrum-charts/assets/29240999/6a03a143-bb08-422c-bc80-56cd4ca7a139)
 
 If a sequential scheme is needed, request to have the spectrum sequential color schemes added or submit a PR (haven't been prioritized yet).
 
