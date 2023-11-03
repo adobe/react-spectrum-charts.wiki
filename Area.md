@@ -26,8 +26,7 @@ If only the `metric` prop is used to set the shape of the area, then the start o
     <Area metric="users" />
 </Chart>
 ```
-
-// Add area image
+![area](https://github.com/adobe/react-spectrum-charts/assets/29240999/86f36311-6ffc-4f29-9f55-d8fb600436bb)
 
 #### Multiple series
 
@@ -39,8 +38,7 @@ If only the `metric` prop is used to set the shape of the area, then the start o
     <Legend position="top" title="Operating system" />
 </Chart>
 ```
-
-// Add stacked area image
+![stackedarea](https://github.com/adobe/react-spectrum-charts/assets/29240999/f861741c-3ea1-473e-830b-0155e5656e59)
 
 ### Start and end
 
