@@ -19,7 +19,7 @@ If you only have one series in your data, both the `type` and `color` props can 
 </Chart>
 ```
 
-//todo horizontal bar image
+![bar](https://github.com/adobe/react-spectrum-charts/assets/29240999/8bb373b5-3a3a-46e1-a08e-340cdd23968e)
 
 #### Vertical Bar
 
@@ -36,7 +36,7 @@ If you only have one series in your data, both the `type` and `color` props can 
 </Chart>
 ```
 
-//todo vertical bar image
+![verticalbar](https://github.com/adobe/react-spectrum-charts/assets/29240999/fb5726c9-107a-4738-bf32-c796bafe1074)
 
 #### Stacked Bar
 
@@ -56,7 +56,7 @@ If you only have one series in your data, both the `type` and `color` props can 
 </Chart>
 ```
 
-/todo stacked bar image
+![stackedbar](https://github.com/adobe/react-spectrum-charts/assets/29240999/2aa91dd6-dc28-4138-832a-51d6b51b1bca)
 
 #### Dodged Bar
 
@@ -76,7 +76,7 @@ If you only have one series in your data, both the `type` and `color` props can 
 </Chart>
 ```
 
-//todo dodged bar image
+![dodgedbar](https://github.com/adobe/react-spectrum-charts/assets/29240999/c35144f0-f4f0-4355-91d4-a261f1af49e5)
 
 #### Trellised Bar
 
@@ -106,7 +106,7 @@ If you only have one series in your data, both the `type` and `color` props can 
 </Chart>
 ```
 
-TODO: add trellis screenshot 
+<img width="885" alt="trellis" src="https://github.com/adobe/react-spectrum-charts/assets/29240999/258041f5-16ab-45f9-bbc6-787fb19c1064">
 
 ### Props
 
