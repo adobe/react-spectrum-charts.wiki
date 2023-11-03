@@ -7,6 +7,7 @@
 ### [Chart](https://github.com/adobe/react-spectrum-charts/wiki/Chart-API)
 
 Chart Components
+----------------
 
 ### [Area](https://github.com/adobe/react-spectrum-charts/wiki/Area)
 
