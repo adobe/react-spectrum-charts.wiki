@@ -2,6 +2,38 @@ The `Trendline` component is used to add average lines, regression (trend) lines
 
 `Trendline`s do not get added to the legend. Only the parent marks get added to the legend.
 
+## Statistical Calculations
+
+You can define what type of trendline you want plotted using the `method` property. `method` supports [regressions](https://en.wikipedia.org/wiki/Regression_analysis) and [rolling windows](https://vega.github.io/vega/docs/transforms/window/). `react-spectrum-charts` will do all of the trendline transformations for you so there is no need to pre-calculate these values.
+
+### Regression
+
+A regression transform fits a two dimensional data set which can assist with identifying trends and anomalies. The two dimensional fit can be written out as an x, y equation (ex. linear equation: y = mx + b).
+
+Supported regression transforms:
+- average: `y = a`
+- linear: `y = a + b * x`
+- logarithmic: `y = a + b * log(x)`
+- exponential: `y = a + exp(b * x)`
+- power: `y = a * pow(x, b)`
+- quadratic: `y = a + b * x + c * pow(x, 2)`
+- polynomial-${number}: `y = a + b * x + ... + k * pow(x, order)`
+
+Note: `linear` is identical to `polynomial-1` and `quadratic` is identical to `polynomial-2`.
+
+### Window
+
+A window transform performs calculations on a set window of data. There is only one window method currently supported which is `movingAverage-${number}`. This transform will average x number of data points leading up to the current data point. For example, if you used `movingAverage-3`, then the 4th data point in the series would average the values of data points 2, 3, and 4 to calculate the 3 point moving average. One thing to note is if there aren't enough data points for the full window prior to the current point, the start of the window will truncate to the start of the data points. For example the `movingAverage-3` of the 2nd data point would be the average of point 1 and 2.
+
+Example
+|x|y|movingAverage-3|
+|-|-|-:|
+|1|4|4|
+|2|6|5|
+|3|8|6|
+|4|1|5|
+|5|0|3|
+
 ## Examples
 
 ### Average line on a bar chart
@@ -16,10 +48,11 @@ The `Trendline` component is used to add average lines, regression (trend) lines
 
 ### Rolling 7 day average on a line chart
 
+For this example, the granularity of the data would be in days.
 ```
 <Chart data={data} >
     <Line>
-        <Trendline method="movingAverage" rollingWindow={7} lineType="dashed" />
+        <Trendline method="movingAverage-7" lineType="dashed" />
     </Line>
 </Chart>
 ```
@@ -80,7 +113,7 @@ The `Trendline` component is used to add average lines, regression (trend) lines
         </tr>
         <tr>
             <td>method</td>
-            <td>'average' | 'exponential' | 'linear' | 'logarithmic' | `movingAverage-${number}` | `polynomial-${number}` | 'power' | 'quadratic';'</td>
+            <td>'average' | 'exponential' | 'linear' | 'logarithmic' | `movingAverage-${number}` | `polynomial-${number}` | 'power' | 'quadratic'</td>
             <td>'linear'</td>
             <td>The type of statistical transform that will be calculated.</td>
         </tr>
@@ -95,12 +128,6 @@ The `Trendline` component is used to add average lines, regression (trend) lines
             <td>number</td>
             <td>–</td>
             <td>If provided, sets the opacity of the trendlines.</td>
-        </tr>
-        <tr>
-            <td>rollingWindow</td>
-            <td>number</td>
-            <td>7</td>
-            <td>If the method is set to moving average, rollingWindow sets the width of the moving window used. So for a 7 day rolling average, pass in day grnularity data, set the method to 'movingAverage' and set the rollingWindow to 7.</td>
         </tr>
     </tbody>
 </table>
