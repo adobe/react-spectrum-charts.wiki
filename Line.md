@@ -13,7 +13,7 @@ The `Line` component is used to display line charts. You can specify the type of
 </Chart>
 ```
 
-//todo add line example image
+![line](https://github.com/adobe/react-spectrum-charts/assets/29240999/5fb8d55e-7f07-4846-a944-d2eb46c477fa)
 
 ### Props
 
