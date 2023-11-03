@@ -2,7 +2,7 @@
 
 The `Annotation` component is used to display a text annotation. The annotation will display at the top of the bar for each data point in `data`.
 
-//todo annotation image
+![annotation](https://github.com/adobe/react-spectrum-charts/assets/29240999/989e7e74-fa52-4193-910e-39d3d80876e1)
 
 ```
 <Chart data={data}>
