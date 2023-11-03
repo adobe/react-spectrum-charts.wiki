@@ -6,7 +6,7 @@
 
 ### [Chart](https://github.com/adobe/react-spectrum-charts/wiki/Chart-API)
 
-### Chart Components
+Chart Components
 
 ### [Area](https://github.com/adobe/react-spectrum-charts/wiki/Area)
 
@@ -18,7 +18,7 @@
 
 ### [Title](https://github.com/adobe/react-spectrum-charts/wiki/Title)
 
-### Supplemental Chart Components
+Supplemental Chart Components
 
 ### [ChartPopover](https://github.com/adobe/react-spectrum-charts/wiki/ChartPopover)
 
@@ -28,7 +28,7 @@
 
 ### [Trendline](https://github.com/adobe/react-spectrum-charts/wiki/Trendline)
 
-### Layout Components
+Layout Components
 
 ### [Axis](https://github.com/adobe/react-spectrum-charts/wiki/Axis)
 
