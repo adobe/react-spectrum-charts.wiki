@@ -71,7 +71,7 @@ data = [{annualGrowth: 0.61}];
 
 The legend for a `Donut` can be displayed the traditional way, positioned next to the chart (`left`, `right`, `top`, or `bottom`). `Donut` also supports positioning the legend directly on the chart. For this, use `position="direct"` on the `Legend`. For other chart type, `direct` will be ignored and the legend will be positioned to the `right` instead.
 
-// todo donut direct labels image
+![donutlegend](https://github.com/adobe/react-spectrum-charts/assets/29240999/185acb27-f47d-4e47-bbda-31fd383ebf80)
 
 ## Examples
 
@@ -86,7 +86,8 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
 </Chart>
 ```
 
-//todo donut image
+![donut](https://github.com/adobe/react-spectrum-charts/assets/29240999/18a88077-29a3-4cab-b87c-cb26e160f254)
+
 
 ### Boolean donut
 
@@ -103,7 +104,7 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
 </Chart>
 ```
 
-//todo boolean donut image
+![booleandonut](https://github.com/adobe/react-spectrum-charts/assets/29240999/6ce4b41e-e55e-45bf-a9eb-0e1df66c9021)
 
 ### Direct labels
 
@@ -116,7 +117,7 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
 </Chart>
 ```
 
-//todo donut direct labels image
+![donutdirectlabels](https://github.com/adobe/react-spectrum-charts/assets/29240999/903ba2a0-c193-4461-82e2-10bc7ee6066f)
 
 ## Props
 
