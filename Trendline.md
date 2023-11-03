@@ -10,6 +10,8 @@ You can define what type of trendline you want plotted using the `method` proper
 
 A regression transform fits a two dimensional data set which can assist with identifying trends and anomalies. The two dimensional fit can be written out as an x, y equation (ex. linear equation: y = mx + b).
 
+One characteristic of regressions is they have a minimum number of data points required to be able to be calculated. The minimum number for most supported methods is 2, however the polynomial methods require 1 more data point than the order of the polynomial. For example, a `polynomial-2` (`quadratic`) requires at least 3 data points to be calculated and a `polynomial-9` would require at least 10 points. If there aren't sufficient points, the trendline may not draw at all.
+
 Supported regression transforms:
 - average: `y = a`
 - linear: `y = a + b * x`
