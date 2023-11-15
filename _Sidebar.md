@@ -10,7 +10,7 @@
 
 ### [Area](https://github.com/adobe/react-spectrum-charts/wiki/Area)
 
-### [Bar](https://github.com/adobe/react-spectrum-charts/wiki/Barr)
+### [Bar](https://github.com/adobe/react-spectrum-charts/wiki/Bar)
 
 ### [Donut](<https://github.com/adobe/react-spectrum-charts/wiki/Donut-(proposal)>)
 
