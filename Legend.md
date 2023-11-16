@@ -28,7 +28,7 @@ The `Legend` component is used to display a legend for the visualization.
       <td>descriptions</td>
       <td>{seriesName: string, description: string}[]</td>
       <td>–</td>
-      <td>An array of objects containing a `seriesName` and `description` property. The seriesName must match the value of the series property on the chart data being passed in. If set, a tooltip will appear when you hover over a legend element. The contents of the tooltip will be the description found in the key-value pair.</td>
+      <td>An array of objects containing a `seriesName` and `description` property. The seriesName must match the value of the series property on the chart data being passed in. If set, a tooltip will appear after a short delay when you hover over a legend element. The contents of the tooltip will be the description found in the key-value pair.</td>
     </tr>
     <tr>
       <td>hiddenEntries</td>
