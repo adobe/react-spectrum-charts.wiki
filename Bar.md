@@ -214,7 +214,13 @@ If you only have one series in your data, both the `type` and `color` props can 
             <td>trellisOrientation</td>
             <td>'horizontal' | 'vertical'</td>
             <td>'horizontal'</td>
-            <td>Determines the direction the trellised charts should be layed out in. Only takes effect when the "trellis" prop is defined.</td>
+            <td>Determines the direction the trellised charts should be laid out in. Only takes effect when the "trellis" prop is defined.</td>
+        </tr>
+<tr>
+            <td>trellisPadding</td>
+            <td>number (0-1)</td>
+            <td>0.2</td>
+            <td>Defines the padding between each sub-chart in the trellis. The padding is calculated as (trellisPadding * axisLength). "axisLength" is the length in pixels of one charts' axis in the direction of the trellis (i.e. x-axis for a horizontal trellis). For more details, see the <a href="https://vega.github.io/vega/docs/scales/#band">Vega band scale docs</a>.</td>
         </tr>
    </tbody>
 </table>
