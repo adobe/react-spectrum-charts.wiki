@@ -20,7 +20,7 @@ Charts use Vega to draw the chart. Vega charts can be rendered as either `svg` o
 
 # Handles
 
-Chart exposes three handles, `copy()`, `download()`, and `getSvg()`. These are exposed so that you can call them from elsewhere in your application. These are accessed by passing a `ref` to `Chart` and calling them from `ref.current` (see examples below).
+Chart exposes four handles, `copy()`, `download()`, `getBase64Png()`, and `getSvg()`. These are exposed so that you can call them from elsewhere in your application. These are accessed by passing a `ref` to `Chart` and calling them from `ref.current` (see examples below).
 
 ## Copy
 
@@ -68,6 +68,30 @@ return (
         </Chart>
 
         <ActionButton onPress={download}>Download</ActionButton>
+    </>
+)
+```
+
+## Get PNG
+
+The `getBase64Png()` method will return the PNG Base 64 string for the current visualization as the resolution for a promise.
+
+### Example
+
+```
+const ref = useRef<ChartHandle>(null);
+
+const getBase64Png = () => {
+    ref.current?.getBase64Png().then(console.log, console.warn)
+}
+
+return (
+    <>
+        <Chart data={data} ref={ref}>
+            <Line />
+        </Chart>
+
+        <ActionButton onPress={getBase64Png}>Log Base64 PNG</ActionButton>
     </>
 )
 ```
