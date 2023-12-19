@@ -23,7 +23,7 @@ Supported regression transforms:
 
 Note: `linear` is identical to `polynomial-1` and `quadratic` is identical to `polynomial-2`.
 
-## Time base regressions
+#### Time base regressions
 
 Timestamps in `react-spectrum-charts` use unix time which is the milliseconds since Jan, 1st 1970 in London. This means that timestamps are on the order of 1.5 trillion. Using such large numbers for the x axis is problematic when calculating regressions. To solve this and get more value out of regression methods, `react-spectrum-charts` normalizes timestamp dimensions so that the regressions are actually calculated using days since the beginning of time period + 1 day.
 
