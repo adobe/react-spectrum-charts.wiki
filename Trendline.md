@@ -23,6 +23,14 @@ Supported regression transforms:
 
 Note: `linear` is identical to `polynomial-1` and `quadratic` is identical to `polynomial-2`.
 
+## Time base regressions
+
+Timestamps in `react-spectrum-charts` use unix time which is the milliseconds since Jan, 1st 1970 in London. This means that timestamps are on the order of 1.5 trillion. Using such large numbers for the x axis is problematic when calculating regressions. To solve this and get more value out of regression methods, `react-spectrum-charts` normalizes timestamp dimensions so that the regressions are actually calculated using days since the beginning of time period + 1 day.
+
+```
+normalizedTimestamp = (timestamp - timePeriodStart + msPerDay) / msPerDay
+```
+
 ### Window
 
 A window transform performs calculations on a set window of data. There is only one window method currently supported which is `movingAverage-${number}`. This transform will average x number of data points leading up to the current data point. For example, if you used `movingAverage-3`, then the 4th data point in the series would average the values of data points 2, 3, and 4 to calculate the 3 point moving average. One thing to note is if there aren't enough data points for the full window prior to the current point, the start of the window will truncate to the start of the data points. For example the `movingAverage-3` of the 2nd data point would be the average of point 1 and 2.
