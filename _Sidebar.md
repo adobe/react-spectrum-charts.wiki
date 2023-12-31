@@ -36,7 +36,7 @@
 
 # Contributions
 
-### [Developer Docs](https://git.corp.adobe.com/AnalyticsUI/prism/wiki/Developer-Docs)
+### [Developer Docs](https://github.com/adobe/react-spectrum-charts/wiki/Developer-Docs)
 
 # Collaborations
 
