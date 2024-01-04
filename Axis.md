@@ -73,6 +73,12 @@ The `Axis` component is used to display the axis, axis labels and grid marks. An
             <td>–</td>
             <td>Sets the format to display the labels in.</td>
         </tr>
+        <tr>
+            <td>labelOrientation</td>
+            <td>'horizontal' | 'vertical'</td>
+            <td>'horizontal'</td>
+            <td>Sets the orientation to display the axis labels in. If using `vertical`, subLabels will not be displayed.</td>
+        </tr>
 <tr>
             <td>labels</td>
             <td>({value: string | number, label?: string | number, align?: LabelAlign, fontWeight?: FontWeight} | number | string)[]</td>
@@ -87,8 +93,19 @@ The following are semantically equivalent: [{value: 2, label: 2, align: 'center'
             <td>–</td>
             <td>An array containing the minimum and maximum values of an axis, for example: `[-10, 10].` The `scaleType` corresponding to the axis must be either `linear` or `time.`</td>
         </tr>
-        <tr> <td>subLabels</td> <td>{value: string | number, subLabel: string, align?: LabelAlign, fontWeight?: FontWeight}[]</td> <td>–</td> <td>Mapping of values to their sub-labels (controlled). This will add a sub-labels below the axis labels. If the provided value is not within the axis domain, it won't be added. </td> </tr> <tr> <td>ticks</td> <td>boolean</td> <td>false</td> <td>Sets whether or not to display ticks for labels.</td> </tr>
-  <tr>
+        <tr>
+            <td>subLabels</td>
+            <td>{value: string | number, subLabel: string, align?: LabelAlign, fontWeight?: FontWeight}[]</td>
+            <td>–</td>
+            <td>Mapping of values to their sub-labels (controlled). This will add a sub-labels below the axis labels. If the provided value is not within the axis domain, it won't be added. Note that if `labelOrientation` is set to `vertical`, `subLabels` will not be displayed.</td>
+        </tr>
+        <tr>
+            <td>ticks</td>
+            <td>boolean</td>
+            <td>false</td>
+            <td>Sets whether or not to display ticks for labels.</td>
+        </tr>
+        <tr>
             <td>tickMinStep</td>
             <td>number</td>
             <td>undefined</td>
@@ -110,7 +127,7 @@ The `Axis` component supports additional content as children.
 
 ### AxisAnnotation
 
-An `AxisAnnotation` can be used to add icons to an axis. These are typically used to provide information in a tooltip or popover for a specific data point or range. 
+An `AxisAnnotation` can be used to add icons to an axis. These are typically used to provide information in a tooltip or popover for a specific data point or range.
 
 #### Example
 
@@ -126,6 +143,7 @@ const axisAnnotationProps = {
     </Axis>
 </Chart>
 ```
+
 // Todo axisannotation image
 
 #### AxisAnnotation Props
