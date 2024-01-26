@@ -91,7 +91,7 @@ The following are semantically equivalent: [{value: 2, label: 2, align: 'center'
             <td>numberFormat</td>
             <td>string</td>
             <td>–</td>
-            <td>Sets the format for numeric axis labels. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#handles" target="_blank">Number locale</a> Number locale will be applied to the number format. </td>
+            <td>Sets the format for numeric axis labels. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Number locale</a> will be applied to the number format.</td>
         </tr>
         <tr>
             <td>range</td>
