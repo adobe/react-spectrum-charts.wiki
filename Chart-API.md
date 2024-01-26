@@ -146,7 +146,6 @@ Example:
 
 ![line-chart_options_standard@2x_1649350993232](https://github.com/adobe/react-spectrum-charts/assets/29240999/e045dafb-9a6b-45ee-aa16-af8b00b6e5e4)
 
-
 It is possible to divide the data using more than one scale and key. The following example will subdivide the data into series by every unique combination of `series` and `period`
 
 Example:
@@ -213,6 +212,48 @@ Example: `['red-500', 'blue-600', 'celery-400']`
 A color scale can also be defined as an array of css colors. This method is the least desirable.
 
 Example: `['#FFF', 'DarkGoldenRod', '#00008B', 'rgb(150, 150, 150)']`
+
+# Locale
+
+`react-spectrum-charts` supports locale for both number and time values. There are multiple methods available for setting the locale definitions.
+
+1. Use a locale code. This will use that default locale definition for both number and time values.
+   - Example: `locale='fr-FR'`
+2. Use a locale code for number/time. There are more default locale definitions available that are specific to number or time. For example `ar-AE` is a default for number but not time and `ar-SY` is a default for time but not number. Defining the desired code at the number/time level provides more customizability.
+   - Example: `locale={{number: 'ar-AE', time: 'ar-SY'}}`
+3. Supply your own locale definitions. You can define any custom definition that you like for number or time locales. The number and time definitions are definied by d3. Check out the d3 github for examples of the [number locale definitions](https://github.com/d3/d3-format/tree/main/locale) and [time locale definitions](https://github.com/d3/d3-time-format/tree/main/locale).
+   - [Number locale definition](https://d3js.org/d3-format#formatLocale)
+   - [Time locale definition](https://d3js.org/d3-time-format#timeFormatLocale)
+
+## Custom locale definition example
+
+```
+import {NumberLocale, TimeLocale} from 'vega'
+
+...
+const numberLocale: NumberLocale = {
+    "decimal": ",",
+    "thousands": "\u00a0",
+    "grouping": [3],
+    "currency": ["", "\u00a0€"],
+    "percent": "\u202f%"
+};
+const timeLocale: TimeLocale = {
+    "dateTime": "%A %e %B %Y à %X",
+    "date": "%d/%m/%Y",
+    "time": "%H:%M:%S",
+    "periods": ["AM", "PM"],
+    "days": ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"],
+    "shortDays": ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."],
+    "months": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"],
+    "shortMonths": ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]
+}
+
+...
+<Chart {...chartProps} locale={{number: numberLocale, time: timeLocale}}>
+...
+
+```
 
 # Props
 
@@ -301,6 +342,12 @@ Example: `['#FFF', 'DarkGoldenRod', '#00008B', 'rgb(150, 150, 150)']`
             <td>boolean</td>
             <td>false</td>
             <td>Defines if the loading screen should be displayed instead of the visualization.</td>
+        </tr>
+        <tr>
+            <td>locale</td>
+            <td>Locale | LocaleCode | { number?: NumberLocaleCode | NumberLocale; time?: TimeLocaleCode | TimeLocale }</td>
+            <td>'en-US'</td>
+            <td>Sets the locale for numeric and time values. Can be set using many different predefined locale codes or you can provide your own locale definitions. See  <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Locale</a> for more details.</td>
         </tr>
         <tr>
             <td>maxWidth</td>
