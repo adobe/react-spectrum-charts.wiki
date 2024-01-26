@@ -217,7 +217,7 @@ Example: `['#FFF', 'DarkGoldenRod', '#00008B', 'rgb(150, 150, 150)']`
 
 `react-spectrum-charts` supports locale for both number and time values. There are multiple methods available for setting the locale definitions.
 
-1. Use a locale code. This will use that default locale definition for both number and time values.
+1. Use a locale code. This will use the provided locale for both number and time values.
    - Example: `locale='fr-FR'`
 2. Use a locale code for number/time. There are more default locale definitions available that are specific to number or time. For example `ar-AE` is a default for number but not time and `ar-SY` is a default for time but not number. Defining the desired code at the number/time level provides more customizability.
    - Example: `locale={{number: 'ar-AE', time: 'ar-SY'}}`
