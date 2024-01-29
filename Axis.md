@@ -118,11 +118,16 @@ The following are semantically equivalent: [{value: 2, label: 2, align: 'center'
             <td>The minimum desired step between axis ticks, in terms of scale domain values. For example, a value of 1 indicates that ticks should not be less than 1 unit apart. Note: This prop is only supported for linear axes.</td>
         </tr>
         <tr>
-        <tr>
             <td>title</td>
             <td>string</td>
             <td>–</td>
             <td>Sets the axis title.</td>
+        </tr>
+        <tr>
+            <td>truncateLabels</td>
+            <td>boolean</td>
+            <td>false</td>
+            <td>If true, labels will be truncated if they are wider than the step size. This is only valid for categorical axes (ex. dimension axis on a bar chart). This setting is also ignored if the `labels` prop is used to control the axis labels.</td>
         </tr>
     </tbody>
 </table>
