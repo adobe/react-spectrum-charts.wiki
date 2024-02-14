@@ -52,5 +52,29 @@ TODO icon
                 </ul>
             </td>
         </tr>
+       <tr>
+            <td>numberFormat</td>
+            <td>string</td>
+            <td>–</td>
+            <td>TODO</td>
+        </tr>
+       <tr>
+            <td>numberType</td>
+            <td>'linear' | 'percentage'</td>
+            <td>–</td>
+            <td>TODO</td>
+        </tr>
+       <tr>
+            <td>orientation</td>
+            <td>'vertical' | 'horizontal'</td>
+            <td>'vertical'</td>
+            <td>TODO</td>
+        </tr>
+       <tr>
+            <td>rscChartProps</td>
+            <td>RscChartProps</td>
+            <td>-</td>
+            <td>Used internally to drill down props from the parent <code>Chart</code> to the sparkline (if displayed). Modify at your own risk!</td>
+        </tr>
     </tbody>
 </table>
