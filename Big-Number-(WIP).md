@@ -46,9 +46,9 @@ TODO icon
             <td>
                 The aggregation method used before displaying the number.
                 <ul>
-                    <li><strong>Last:</strong> display only the last value of `dataKey` from the `Chart` data</li>
-                    <li><strong>Sum:</strong> display the sum of all the `dataKey` in the `Chart` data</li>
-                    <li><strong>Average:</strong> display the arithmetic mean of the `dataKey` in the `Chart` data</li>
+                    <li><strong>Last:</strong> display only the last value of <code>dataKey</code> from the <code>Chart</code> data</li>
+                    <li><strong>Sum:</strong> display the sum of all the <code>dataKey</code> in the <code>Chart</code> data</li>
+                    <li><strong>Average:</strong> display the arithmetic mean of the <code>dataKey</code> in the <code>Chart</code> data</li>
                 </ul>
             </td>
         </tr>
