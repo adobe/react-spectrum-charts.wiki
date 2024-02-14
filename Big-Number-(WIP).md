@@ -4,6 +4,6 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 
 Lastly, you can tell `BigNumber` to display a "spark line" (a basic line chart that provides graphical context of the `BigNumber` data).
 
-# Examples
+## Examples
 
-# Props
+## Props
