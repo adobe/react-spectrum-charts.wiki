@@ -22,6 +22,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 ```
 <img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/1d937cc8-52dc-40c6-9948-2aa24bd829e1">
 
+
 #### Vertical with Icon
 ```
 <Chart
@@ -39,6 +40,38 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 ```
 <img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/7fd4f835-e701-4d8d-a519-6eed748f5eae">
 
+
+#### Horizontal with Sparkline
+```
+<Chart
+  data={[
+    /* previous data values omitted for brevity */
+    {
+      x: 19,
+      y: 55
+    },
+    {
+      x: 20,
+      y: 90
+    }
+  ]}
+  height={100}
+  width={200}
+>
+  <BigNumber
+    dataKey="x"
+    label="Visitors"
+    orientation="horizontal"
+  >
+    <Line
+      dimension="x"
+      metric="y"
+      scaleType="linear"
+    />
+  </BigNumber>
+</Chart>
+```
+<img width="450" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/b94d101a-8679-43b5-b11c-bbfca054b503">
 
 
 ## Props
@@ -83,25 +116,26 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
                     <li><strong>Sum:</strong> display the sum of all the <code>dataKey</code> in the <code>Chart</code> data</li>
                     <li><strong>Average:</strong> display the arithmetic mean of the <code>dataKey</code> in the <code>Chart</code> data</li>
                 </ul>
+                Additionally, the <code>last</code> method adds a visual callout on the sparkline, if a sparkline is included.
             </td>
         </tr>
        <tr>
             <td>numberFormat</td>
             <td>string</td>
-            <td>TODO describe default formatting behavior</td>
-            <td>TODO</td>
+            <td>-</td>
+            <td>Sets the format for numeric axis labels. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Number locale</a> will be applied to the number format.</td>
         </tr>
        <tr>
             <td>numberType</td>
             <td>'linear' | 'percentage'</td>
             <td>'linear' TODO this isn't reflected in prop default values</td>
-            <td>TODO</td>
+            <td>Automatically formats the number as a percentage if specified.  Otherwise, uses the numberFormat prop.</td>
         </tr>
        <tr>
             <td>orientation</td>
             <td>'vertical' | 'horizontal'</td>
             <td>'vertical'</td>
-            <td>TODO</td>
+            <td>Specifies the visual direction for this component's elements.  See visual examples above.</td>
         </tr>
        <tr>
             <td>rscChartProps</td>
