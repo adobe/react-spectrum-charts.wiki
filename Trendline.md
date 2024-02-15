@@ -13,6 +13,7 @@ A regression transform fits a two dimensional data set which can assist with ide
 One characteristic of regressions is they have a minimum number of data points required to be able to be calculated. The minimum number for most supported methods is 2, however the polynomial methods require 1 more data point than the order of the polynomial. For example, a `polynomial-2` (`quadratic`) requires at least 3 data points to be calculated and a `polynomial-9` would require at least 10 points. If there aren't sufficient points, the trendline may not draw at all.
 
 Supported regression transforms:
+
 - average: `y = a`
 - linear: `y = a + b * x`
 - logarithmic: `y = a + b * log(x)`
@@ -59,6 +60,7 @@ Example
 ### Rolling 7 day average on a line chart
 
 For this example, the granularity of the data would be in days.
+
 ```
 <Chart data={data} >
     <Line>
@@ -90,6 +92,12 @@ For this example, the granularity of the data would be in days.
             <td>SpectrumColor | CssColor</td>
             <td>–</td>
             <td>The line color of the trendline. If undefined, will default to the color of the series that it represents.</td>
+        </tr>
+        <tr>
+            <td>dimensionExtent</td>
+            <td>[number | 'domain' | null, number | 'domain' | null]</td>
+            <td>–</td>
+            <td>The start and end point for drawing the trendline. If undefined, will default to the value of the `dimensionRange`. If 'domain' is used as a start or end value, this will extrapolate the trendline out to the beginning and end of the chart domain respectively. If null is used as a start or end value, the trendline will be be drawn from the first data point to the last data point respectively.</td>
         </tr>
         <tr>
             <td>dimensionRange</td>
