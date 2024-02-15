@@ -1,0 +1,80 @@
+The `BigNumber` component calls attention to important metrics.  A `BigNumber` gets data from a parent `Chart`.
+
+You can specify which data dimension (`dataKey`) a `BigNumber` should display.  Also, you can optionally specify a data aggregation `method`, as well as custom formatting with `orientation`, `numberType`, and/or `numberFormat`.
+
+Lastly, you can tell `BigNumber` to display a "sparkline" (a basic line chart that provides graphical context of the `BigNumber` data).
+
+TODO icon
+
+## Examples
+
+## Props
+
+
+<table>
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>type</th>
+            <th>default</th>
+            <th>description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>children</td>
+            <td>LineElement | IconElement</td>
+            <td>–</td>
+            <td>Optional sparkline and icon elements.</td>
+        </tr>
+        <tr>
+            <td>dataKey</td>
+            <td>string</td>
+            <td>–</td>
+            <td>The key in the data to display.</td>
+        </tr>
+        <tr>
+            <td>label</td>
+            <td>string</td>
+            <td>–</td>
+            <td>A custom display name that titles the data shown. TODO use spectrum spec terminology</td>
+        </tr>
+        <tr>
+            <td>method</td>
+            <td>'sum' | 'avg' | 'last'</td>
+            <td>'last' TODO this is not reflected in the component default values</td>
+            <td>
+                The aggregation method used before displaying the number.
+                <ul>
+                    <li><strong>Last:</strong> display only the last value of <code>dataKey</code> from the <code>Chart</code> data</li>
+                    <li><strong>Sum:</strong> display the sum of all the <code>dataKey</code> in the <code>Chart</code> data</li>
+                    <li><strong>Average:</strong> display the arithmetic mean of the <code>dataKey</code> in the <code>Chart</code> data</li>
+                </ul>
+            </td>
+        </tr>
+       <tr>
+            <td>numberFormat</td>
+            <td>string</td>
+            <td>–</td>
+            <td>TODO</td>
+        </tr>
+       <tr>
+            <td>numberType</td>
+            <td>'linear' | 'percentage'</td>
+            <td>–</td>
+            <td>TODO</td>
+        </tr>
+       <tr>
+            <td>orientation</td>
+            <td>'vertical' | 'horizontal'</td>
+            <td>'vertical'</td>
+            <td>TODO</td>
+        </tr>
+       <tr>
+            <td>rscChartProps</td>
+            <td>RscChartProps</td>
+            <td>-</td>
+            <td>Used internally to drill down props from the parent <code>Chart</code> to the sparkline (if displayed). Modify at your own risk!</td>
+        </tr>
+    </tbody>
+</table>
