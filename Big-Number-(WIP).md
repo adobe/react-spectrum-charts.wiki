@@ -6,6 +6,41 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 
 ## Examples
 
+#### Basic Horizontal
+```
+<Chart
+  data={[{ x: 20, y: 90 }]}
+  height={100}
+  width={200}
+>
+  <BigNumber
+    dataKey="x"
+    label="Visitors"
+    orientation="horizontal"
+  />
+</Chart>
+```
+<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/1d937cc8-52dc-40c6-9948-2aa24bd829e1">
+
+#### Vertical with Icon
+```
+<Chart
+  data={[{ x: 20, y: 90 }]}
+  height={100}
+  width={200}
+>
+  <BigNumber
+    dataKey="x"
+    icon={<Amusementpark />} // From react-spectrum icons
+    label="Visitors"
+    orientation="horizontal"
+  />
+</Chart>
+```
+<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/7fd4f835-e701-4d8d-a519-6eed748f5eae">
+
+
+
 ## Props
 
 
