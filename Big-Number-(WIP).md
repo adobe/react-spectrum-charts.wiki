@@ -55,13 +55,13 @@ TODO icon
        <tr>
             <td>numberFormat</td>
             <td>string</td>
-            <td>–</td>
+            <td>TODO describe default formatting behavior</td>
             <td>TODO</td>
         </tr>
        <tr>
             <td>numberType</td>
             <td>'linear' | 'percentage'</td>
-            <td>–</td>
+            <td>'linear' TODO this isn't reflected in prop default values</td>
             <td>TODO</td>
         </tr>
        <tr>
