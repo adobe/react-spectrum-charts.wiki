@@ -31,7 +31,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 >
   <BigNumber
     dataKey="x"
-    icon={<Amusementpark />} // From react-spectrum icons
+    icon={<Amusementpark />} /* From react-spectrum icons */
     label="Visitors"
     orientation="horizontal"
   />
