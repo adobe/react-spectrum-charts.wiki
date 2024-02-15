@@ -2,9 +2,7 @@ The `BigNumber` component calls attention to important metrics.  A `BigNumber` g
 
 You can specify which data dimension (`dataKey`) a `BigNumber` should display.  Also, you can optionally specify a data aggregation `method`, as well as custom formatting with `orientation`, `numberType`, and/or `numberFormat`.
 
-Lastly, you can tell `BigNumber` to display a "sparkline" (a basic line chart that provides graphical context of the `BigNumber` data).
-
-TODO icon
+`BigNumber` can also display an icon and/or "sparkline" (basic line chart) to provide better context for the data.
 
 ## Examples
 
