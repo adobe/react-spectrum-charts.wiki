@@ -73,6 +73,57 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 ```
 <img width="450" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/b94d101a-8679-43b5-b11c-bbfca054b503">
 
+#### Vertical with Icon and Sparkline
+```
+<Chart
+   data={[
+    /* previous data values omitted for brevity */
+    {
+      x: 19,
+      y: 55
+    },
+    {
+      x: 20,
+      y: 90
+    }
+  ]}
+  height={100}
+  width={200}
+>
+  <BigNumber
+    dataKey="x"
+    icon={<Amusementpark />} /* From react-spectrum icons */
+    label="Visitors"
+    orientation="vertical"
+  >
+    <Line
+      dimension="x"
+      metric="y"
+      scaleType="linear"
+    />
+  </BigNumber>
+</Chart>
+```
+<img width="350" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/1406e0db-81f9-4ec9-bfcd-c7e8865d8465">
+
+#### Currency Format
+```
+<Chart
+  data={[{ value: 255.56 }]}
+  height={600}
+  locale="de-DE"
+  width={600}
+>
+  <BigNumber
+    dataKey="value"
+    label="Ad Spend"
+    numberFormat="$,.2f"
+    orientation="horizontal"
+  />
+</Chart>
+```
+<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/f9e71643-2f00-4e49-aec2-dcc7d1629d64">
+
 
 ## Props
 
@@ -89,34 +140,40 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
     <tbody>
         <tr>
             <td>children</td>
-            <td>LineElement | IconElement</td>
+            <td>LineElement</td>
             <td>–</td>
-            <td>Optional sparkline and icon elements.</td>
+            <td>Optional sparkline element.</td>
         </tr>
         <tr>
             <td>dataKey</td>
             <td>string</td>
             <td>–</td>
-            <td>The key in the data to display.</td>
+            <td>The key that references the metric this component will display.</td>
+        </tr>
+        <tr>
+            <td>icon</td>
+            <td>IconElement</td>
+            <td>–</td>
+            <td>Optional icon element.</td>
         </tr>
         <tr>
             <td>label</td>
             <td>string</td>
             <td>–</td>
-            <td>A custom display name that titles the data shown. TODO use spectrum spec terminology</td>
+            <td>A custom metric label that titles the data shown.</td>
         </tr>
         <tr>
             <td>method</td>
             <td>'sum' | 'avg' | 'last'</td>
             <td>'last' TODO this is not reflected in the component default values</td>
             <td>
-                The aggregation method used before displaying the number.
+                The aggregation method used before displaying the metric value.
                 <ul>
-                    <li><strong>Last:</strong> display only the last value of <code>dataKey</code> from the <code>Chart</code> data</li>
+                    <li><strong>Last:</strong> display only the last metric value of <code>dataKey</code> from the <code>Chart</code> data</li>
                     <li><strong>Sum:</strong> display the sum of all the <code>dataKey</code> in the <code>Chart</code> data</li>
                     <li><strong>Average:</strong> display the arithmetic mean of the <code>dataKey</code> in the <code>Chart</code> data</li>
                 </ul>
-                Additionally, the <code>last</code> method adds a visual callout on the sparkline, if a sparkline is included.
+                Additionally, the <code>last</code> method adds a visual indicator of the last value on the sparkline (if a sparkline is shown).
             </td>
         </tr>
        <tr>
@@ -129,7 +186,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
             <td>numberType</td>
             <td>'linear' | 'percentage'</td>
             <td>'linear' TODO this isn't reflected in prop default values</td>
-            <td>Automatically formats the number as a percentage if specified.  Otherwise, uses the numberFormat prop.</td>
+            <td>If set to <code>percentage</code>, automatically formats the number as a percentage.  Otherwise, this component relies on the <code>numberFormat</code> prop.</td>
         </tr>
        <tr>
             <td>orientation</td>
