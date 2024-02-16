@@ -1,8 +1,8 @@
-The `BigNumber` component calls attention to important metrics.  A `BigNumber` gets data from a parent `Chart`.
+The `BigNumber` component calls attention to a specified data metric.  A `BigNumber` gets its data from a parent `Chart`.
 
-You can specify which data dimension (`dataKey`) a `BigNumber` should display.  Also, you can optionally specify a data aggregation `method`, as well as custom formatting with `orientation`, `numberType`, and/or `numberFormat`.
+You can specify which data dimension (`dataKey`) a `BigNumber` should display.  Also, you can optionally specify a metric aggregation `method`, as well as custom formatting with `orientation`, `numberType`, and/or `numberFormat`.
 
-`BigNumber` can also display an icon and/or "sparkline" (basic line chart) to provide better context for the data.
+`BigNumber` can also display an icon and/or "sparkline" (basic line chart) to provide better context for the metric.
 
 ## Examples
 
