@@ -165,7 +165,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
         <tr>
             <td>method</td>
             <td>'sum' | 'avg' | 'last'</td>
-            <td>'last' TODO this is not reflected in the component default values</td>
+            <td>'last'</td>
             <td>
                 The aggregation method used before displaying the metric value.
                 <ul>
@@ -185,7 +185,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
        <tr>
             <td>numberType</td>
             <td>'linear' | 'percentage'</td>
-            <td>'linear' TODO this isn't reflected in prop default values</td>
+            <td>'linear'</td>
             <td>If set to <code>percentage</code>, automatically formats the number as a percentage.  Otherwise, this component relies on the <code>numberFormat</code> prop.</td>
         </tr>
        <tr>
