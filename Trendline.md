@@ -83,9 +83,9 @@ For this example, the granularity of the data would be in days.
     <tbody>
         <tr>
             <td>children</td>
-            <td>ChartTooltip</td>
+            <td>ChartTooltip | TrendlineAnnotation</td>
             <td>–</td>
-            <td>Tooltip to be display when hovering over the trendline.</td>
+            <td>Supplementary content to render with a trendline.</td>
         </tr>
         <tr>
             <td>color</td>
@@ -149,3 +149,22 @@ For this example, the granularity of the data would be in days.
         </tr>
     </tbody>
 </table>
+
+## TrendlineAnnotation
+
+The `TrendlineAnnotation` component will render a text annotation on the trendline, calling out the trendline value at the point. `TrendlineAnnotation` can be defined as a child of a `Trendline`. If an annotation cannot be rendered without overlapping over graphical marks or text, it will not be rendered. Because of this, `TrendlineAnnotation`s should be thought of as "nice to haves".
+
+### Text collisions
+
+Annotations on a trendline use logic to identify if the annotation will overlap any of the underlying marks (`Scatter`, `Line`, etc.), the `Trendline`, and even other annotations. If an annotation would overlap other graphical marks or text, then the logic will cycle through the available render positions to see if it can render the annotation without overlapping (see order of annotation position below). If so, it will render in that position and if not, the annotation will not be rendered.
+
+#### Annotation position order
+
+- top
+- bottom
+- right
+- left
+- top-right
+- top-left
+- bottom-right
+- bottom-left
