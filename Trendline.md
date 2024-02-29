@@ -152,13 +152,13 @@ For this example, the granularity of the data would be in days.
 
 ## TrendlineAnnotation
 
+[[/images/trendlineAnnotation.png|Trendline annotation]]
+
 The `TrendlineAnnotation` component will render a text annotation on the trendline, calling out the trendline value at the point. `TrendlineAnnotation` can be defined as a child of a `Trendline`. If an annotation cannot be rendered without overlapping over graphical marks or text, it will not be rendered. Because of this, `TrendlineAnnotation`s should be thought of as "nice to haves".
 
 ### Text collisions
 
 Annotations on a trendline use logic to identify if the annotation will overlap any of the underlying marks (`Scatter`, `Line`, etc.), the `Trendline`, and even other annotations. If an annotation would overlap other graphical marks or text, then the logic will cycle through the available render positions to see if it can render the annotation without overlapping (see order of annotation position below). If so, it will render in that position and if not, the annotation will not be rendered.
-
-[[/images/trendlineAnnotationTextCollisions.png|Trendline annotation text collision]]
 
 #### Annotation position order
 
@@ -170,3 +170,57 @@ Annotations on a trendline use logic to identify if the annotation will overlap 
 - top-left
 - bottom-right
 - bottom-left
+
+#### Example
+
+```
+<Chart {...chartProps}>
+    <Axis position="bottom" grid ticks baseline title="Speed (normal)" />
+    <Axis position="left" grid ticks baseline title="Handling (normal)" />
+    <Scatter color="weightClass" dimension="speedNormal" metric="handlingNormal">
+        <Trendline method="median" dimensionExtent={['domain', 'domain']} lineWidth="S">
+            <TrendlineAnnotation dimensionValue="end" prefix="Speed:" />
+        </Trendline>
+    </Scatter>
+    <Legend title="Weight class" highlight position="right" />
+    <Title text="Mario Kart 8 Character Data" />
+</Chart>
+
+```
+
+[[/images/trendlineAnnotationTextCollisions.png|Trendline annotation text collision]]
+
+In the chart above, the annoations are being displayed at the end of the trendline. The first annotation attempted to place the text at top, bottom, right, left, and top-right but all of these failed since there wasn't enough room. Finally it attempted to place the text at the top-left and was successful. The same goes for the second annotation. The third annotation was not able to find any position that it could place the text without a collision so the annotation was not rendered
+
+### Props
+
+<table>
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>type</th>
+            <th>default</th>
+            <th>description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>dimensionValue</td>
+            <td>'start' | 'end' | number</td>
+            <td>'end'</td>
+            <td>Where on the dimension axis to place the trendline annotation anchor.</td>
+        </tr>
+        <tr>
+            <td>numberFormat</td>
+            <td>string</td>
+            <td>''</td>
+            <td>Sets the format of the displayed trendline value. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Number locale</a> will be applied to the number format.</td>
+        </tr>
+        <tr>
+            <td>prefix</td>
+            <td>string</td>
+            <td>''</td>
+            <td>Text string that will prefix the trendline value</td>
+        </tr>
+    </tbody>
+</table>
