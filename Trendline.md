@@ -190,7 +190,7 @@ Annotations on a trendline use logic to identify if the annotation will overlap 
 
 [[/images/trendlineAnnotationTextCollisions.png|Trendline annotation text collision]]
 
-In the chart above, the annoations are being displayed at the end of the trendline. The first annotation attempted to place the text at top, bottom, right, left, and top-right but all of these failed since there wasn't enough room. Finally it attempted to place the text at the top-left and was successful. The same goes for the second annotation. The third annotation was not able to find any position that it could place the text without a collision so the annotation was not rendered
+In the chart above, the annoations are being displayed at the end of the trendline. The first annotation attempted to place the text at top, bottom, right, left, and top-right (all relative to the end point) but all of these failed since there wasn't enough room. Finally it attempted to place the text at the top-left (relative to the end point) and was successful. The same goes for the second annotation. The third annotation was not able to find any position that it could place the text without a collision so the annotation was not rendered.
 
 ### Props
 
