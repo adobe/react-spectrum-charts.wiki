@@ -158,6 +158,8 @@ The `TrendlineAnnotation` component will render a text annotation on the trendli
 
 Annotations on a trendline use logic to identify if the annotation will overlap any of the underlying marks (`Scatter`, `Line`, etc.), the `Trendline`, and even other annotations. If an annotation would overlap other graphical marks or text, then the logic will cycle through the available render positions to see if it can render the annotation without overlapping (see order of annotation position below). If so, it will render in that position and if not, the annotation will not be rendered.
 
+[[/images/trendlineAnnotationTextCollisions.png|Trendline annotation text collision]]
+
 #### Annotation position order
 
 - top
