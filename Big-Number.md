@@ -20,7 +20,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   />
 </Chart>
 ```
-<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/1d937cc8-52dc-40c6-9948-2aa24bd829e1">
+<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/f138d753-e06f-4f93-b9e6-e3c8db63f759">
 
 
 #### Vertical with Icon
@@ -38,7 +38,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   />
 </Chart>
 ```
-<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/7fd4f835-e701-4d8d-a519-6eed748f5eae">
+<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/c1dfcc3a-2663-4b17-beb9-5f586f084ebf">
 
 
 #### Horizontal with Sparkline
@@ -71,7 +71,8 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   </BigNumber>
 </Chart>
 ```
-<img width="450" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/b94d101a-8679-43b5-b11c-bbfca054b503">
+<img width="450" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/534851b1-fedd-4d42-b7c1-8c6fd2da920e">
+
 
 #### Vertical with Icon and Sparkline
 ```
@@ -104,7 +105,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   </BigNumber>
 </Chart>
 ```
-<img width="350" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/1406e0db-81f9-4ec9-bfcd-c7e8865d8465">
+<img width="350" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/3d17f6b1-1b59-4646-9d7e-5c7cef76856a">
 
 #### Currency Format
 ```
@@ -122,7 +123,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   />
 </Chart>
 ```
-<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/f9e71643-2f00-4e49-aec2-dcc7d1629d64">
+<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/d4acda3a-65b5-40c3-b97d-e99db226f92c">
 
 
 ## Props
