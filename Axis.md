@@ -71,7 +71,7 @@ The `Axis` component is used to display the axis, axis labels and grid marks. An
             <td>labelFormat</td>
             <td>'duration' | 'linear' | 'percentage' | 'time'</td>
             <td>–</td>
-            <td>Sets the format to display the labels in.</td>
+            <td>Sets the format to display the labels in. `duration` will display seconds value in an HH:MM:SS format (ex: 3661 = 01:01:01).</td>
         </tr>
         <tr>
             <td>labelOrientation</td>
