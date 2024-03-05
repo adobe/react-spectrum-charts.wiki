@@ -69,7 +69,7 @@ The `Axis` component is used to display the axis, axis labels and grid marks. An
         </tr>
         <tr>
             <td>labelFormat</td>
-            <td>'linear' | 'percentage' | 'time'</td>
+            <td>'duration' | 'linear' | 'percentage' | 'time'</td>
             <td>–</td>
             <td>Sets the format to display the labels in.</td>
         </tr>
