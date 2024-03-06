@@ -215,15 +215,13 @@ Example: `['#FFF', 'DarkGoldenRod', '#00008B', 'rgb(150, 150, 150)']`
 
 # Locale
 
-`react-spectrum-charts` supports locale for both number and time values. There are multiple methods available for setting the locale definitions.
+`react-spectrum-charts` supports locale for both number and date/time values. There are multiple methods available for setting the locale definitions.
 
-1. Use a locale code. This will use the provided locale for both number and time values.
+1. Use a locale code. This will use the provided locale for both number and date/time values.
    - Example: `locale='fr-FR'`
-2. Use a locale code for number/time. There are more default locale definitions available that are specific to number or time. For example `ar-AE` is a default for number but not time and `ar-SY` is a default for time but not number. Defining the desired code at the number/time level provides more customizability.
+2. Use different locale codes for number and date/time. For example you can specify ar-AE to be used for numbers, and ar-SY to be used for dates/times. This method may be appropriate for use cases that require more customizability than using a single locale.
    - Example: `locale={{number: 'ar-AE', time: 'ar-SY'}}`
-3. Supply your own locale definitions. You can define any custom definition that you like for number or time locales. The number and time definitions are definied by d3. Check out the d3 github for examples of the [number locale definitions](https://github.com/d3/d3-format/tree/main/locale) and [time locale definitions](https://github.com/d3/d3-time-format/tree/main/locale).
-   - [Number locale definition](https://d3js.org/d3-format#formatLocale)
-   - [Time locale definition](https://d3js.org/d3-time-format#timeFormatLocale)
+3. Provide your own locale definitions. You can create any custom definition for number or date/ time locales, using the properties available for the [formatLocale](https://d3js.org/d3-format#formatLocale) and [timeFormatLocale](https://d3js.org/d3-time-format#timeFormatLocale) methods, respectively. For examples for various locales, check out [number locale definitions](https://github.com/d3/d3-format/tree/main/locale) and [time locale definitions](https://github.com/d3/d3-time-format/tree/main/locale).
 
 ## Custom locale definition example
 
@@ -235,12 +233,12 @@ const numberLocale: NumberLocale = {
     "decimal": ",",
     "thousands": "\u00a0",
     "grouping": [3],
-    "currency": ["", "\u00a0€"],
+    "currency": ["", "\u00a0CHF"],
     "percent": "\u202f%"
 };
 const timeLocale: TimeLocale = {
     "dateTime": "%A %e %B %Y à %X",
-    "date": "%d/%m/%Y",
+    "date": "%d.%m.%Y",
     "time": "%H:%M:%S",
     "periods": ["AM", "PM"],
     "days": ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"],
