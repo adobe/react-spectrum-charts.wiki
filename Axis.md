@@ -89,9 +89,9 @@ The following are semantically equivalent: [{value: 2, label: 2, align: 'center'
         </tr>
         <tr>
             <td>numberFormat</td>
-            <td>string</td>
+            <td>'currency' | 'shortCurrency' | 'shortNumber' | 'standardNumber' | string</td>
             <td>–</td>
-            <td>Sets the format for numeric axis labels. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Number locale</a> will be applied to the number format.</td>
+            <td>Sets the format for numeric axis labels. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Number locale</a> will be applied to the number format. The following presets are also provided: currency ($2.50), shortCurrency ($20M), shortNumber (3B), standardNumber (2,500)</td>
         </tr>
         <tr>
             <td>range</td>
