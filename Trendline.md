@@ -205,6 +205,12 @@ In the chart above, the annoations are being displayed at the end of the trendli
     </thead>
     <tbody>
         <tr>
+            <td>badge</td>
+            <td>boolean</td>
+            <td>false</td>
+            <td>Displays the annotation text as a badge. Contrast checker is used on the annotation text to ensure a contrast greater that 3.5 when compared to the badge color.</td>
+        </tr>
+        <tr>
             <td>dimensionValue</td>
             <td>'start' | 'end' | number</td>
             <td>'end'</td>
