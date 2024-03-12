@@ -16,7 +16,7 @@
 
 ### [Line](https://github.com/adobe/react-spectrum-charts/wiki/Line)
 
-### [Title](https://github.com/adobe/react-spectrum-charts/wiki/Title)
+### [Scatter](https://github.com/adobe/react-spectrum-charts/wiki/Scatter)
 
 **Supplemental Chart Components**
 
@@ -33,6 +33,8 @@
 ### [Axis](https://github.com/adobe/react-spectrum-charts/wiki/Axis)
 
 ### [Legend](https://github.com/adobe/react-spectrum-charts/wiki/Legend)
+
+### [Title](https://github.com/adobe/react-spectrum-charts/wiki/Title)
 
 # Contributions
 
