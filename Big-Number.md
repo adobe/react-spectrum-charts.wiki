@@ -20,7 +20,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   />
 </Chart>
 ```
-<img width="250" alt="20 visitors" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/d67c68c3-32c5-4b43-bdda-f25da6a11ff9">
+<img width="200" alt="20 visitors" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/d67c68c3-32c5-4b43-bdda-f25da6a11ff9">
 
 
 #### Vertical with Icon
