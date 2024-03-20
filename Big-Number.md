@@ -20,7 +20,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   />
 </Chart>
 ```
-<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/f138d753-e06f-4f93-b9e6-e3c8db63f759">
+<img width="250" alt="20 visitors" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/d67c68c3-32c5-4b43-bdda-f25da6a11ff9">
 
 
 #### Vertical with Icon
@@ -32,13 +32,13 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 >
   <BigNumber
     dataKey="x"
-    icon={<Amusementpark />} /* From react-spectrum icons */
+    icon={<User />} /* From react-spectrum icons */
     label="Visitors"
     orientation="horizontal"
   />
 </Chart>
 ```
-<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/c1dfcc3a-2663-4b17-beb9-5f586f084ebf">
+<img width="250" alt="20 visitors" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/eeb8abd3-513e-4358-82cb-d15f61e7a5e4">
 
 
 #### Horizontal with Sparkline
@@ -71,7 +71,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   </BigNumber>
 </Chart>
 ```
-<img width="450" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/534851b1-fedd-4d42-b7c1-8c6fd2da920e">
+<img width="450" alt="20 visitors" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/488596e4-731d-437b-b94f-d671aea8370f">
 
 
 #### Vertical with Icon and Sparkline
@@ -93,7 +93,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
 >
   <BigNumber
     dataKey="x"
-    icon={<Amusementpark />} /* From react-spectrum icons */
+    icon={<User />} /* From react-spectrum icons */
     label="Visitors"
     orientation="vertical"
   >
@@ -105,7 +105,8 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   </BigNumber>
 </Chart>
 ```
-<img width="350" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/3d17f6b1-1b59-4646-9d7e-5c7cef76856a">
+<img width="350" alt="20 visitors" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/5f2c7085-f6e3-4f64-9ec7-acdd4290528c">
+
 
 #### Currency Format
 ```
@@ -123,7 +124,7 @@ You can specify which data dimension (`dataKey`) a `BigNumber` should display.  
   />
 </Chart>
 ```
-<img width="250" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/d4acda3a-65b5-40c3-b97d-e99db226f92c">
+<img width="250" alt="255,56 euros Ad Spend" src="https://github.com/adobe/react-spectrum-charts/assets/20342122/ffae21d3-adf7-4343-afaa-5829ca3acc9c">
 
 
 ## Props
