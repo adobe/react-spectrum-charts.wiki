@@ -15,31 +15,31 @@ In this approach, the animation timer acts as a linear source of truth for time 
 The following code is the most important part of the spec:
 ```json
 "signals": [
-    {
-      "name": "timerValue",
-      "value": "0",
-      "on": [{"events": "timer{16}", "update": "min(1, timerValue + (1 / 60))"}] // 1 second timer duration (60 fps)
-   }
-  ],
+  {
+    "name": "timerValue",
+    "value": "0",
+    "on": [{"events": "timer{16}", "update": "min(1, timerValue + (1 / 60))"}] // 1 second timer duration (60 fps)
+  }
+],
 ```
 ```json
 "marks": [
-    {
-      "name": "line",
-      "type": "line",
-      "from": {"data": "table"},
-      "interactive": false,
-      "encode": {
-        "enter": {
-          "stroke": {"value": "rgb(15, 181, 174)"},
-          "x": {"scale": "xTime", "field": "datetime0"}
-        },
-        "update": {
-          "y": {"scale": "yLinear", "signal": "datum.value * (1 - pow(1 - timerValue, 3))"} // directly transform timerValue to create easing
-        }
+  {
+    "name": "line",
+    "type": "line",
+    "from": {"data": "table"},
+    "interactive": false,
+    "encode": {
+      "enter": {
+        "stroke": {"value": "rgb(15, 181, 174)"},
+        "x": {"scale": "xTime", "field": "datetime0"}
+      },
+      "update": {
+        "y": {"scale": "yLinear", "signal": "datum.value * (1 - pow(1 - timerValue, 3))"} // directly transform timerValue to create easing
       }
     }
-  ],
+  }
+],
 ```
 
 The `(1 - pow(1 - timerValue, 3))` is an implementation of [this easing function](https://easings.net/#easeOutCubic), which is a simpler approach than using a Vega scale.
