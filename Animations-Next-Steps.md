@@ -14,7 +14,7 @@ In this approach, the animation timer acts as a linear source of truth for time 
 
 The following code is the most important part of the spec:
 ```json
-  "signals": [
+"signals": [
     {
       "name": "timerValue",
       "value": "0",
