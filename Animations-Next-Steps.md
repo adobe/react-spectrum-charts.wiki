@@ -7,7 +7,12 @@ This note assumes you are familiar with [previous research on animating RSC char
 The developer explored two approaches for data value animations:
 
 ### Vega Scale Easing
-The previous research explored using Vega scales for animation easing.  While this approach works for basic easing, it doesn't let us use conditionals or complex math for easing functions.  One other drawback is that adding scales actually takes more code than the more powerful alternative.
+The previous research explored using Vega scales for animation easing.  While this approach works for basic easing, it .  One other drawback is that adding scales actually takes more code than the more powerful alternative.
+
+### Drawbacks of Vega Scale Easing
+* doesn't let us use conditionals or complex math for easing functions
+* scales are approximating easing functions, and those approximations aren't as smooth visually as the real function TODO add demo
+* actually takes more code than the next option
 
 ### Linear Timer with As-Needed Easing Multiplication
 In this approach, the animation timer acts as a linear source of truth for time progression.  Then, the timer value is mathematically transformed inside each specific animation mark.
