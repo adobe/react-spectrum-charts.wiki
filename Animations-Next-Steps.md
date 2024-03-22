@@ -4,6 +4,8 @@ This note assumes you are familiar with [previous research on animating RSC char
 
 ## 📈 Data Value animations
 
+The developer explored two approaches for data value animations:
+
 ### Vega Scale Easing
 The previous research explored using Vega scales for animation easing.  While this approach works for basic easing, it doesn't let us use conditionals or complex math for easing functions.  One other drawback is that adding scales actually takes more code than the more powerful alternative.
 
@@ -52,8 +54,8 @@ Overall, this approach is simpler and more powerful than the previous approach.
 * In the Vega specs shown above, the linear timer starts at 0 when the spec loads.  So if the spec is ever modified, it will re-animate.  Any implementation of spec-based interactivity (like highlighting line points) must intentionally work around resetting the animation timer.
 
 ## 👻 Opacity animations
-two opacity approaches
+The developer explored two approaches for opacity animations:
 
-linear timer + scaled multiplication
+### Linear Timer with Vega Scale scaling
 
-possibly using linear timer + direct function multiplication
+### Linear Timer with As-Needed Easing Multiplication
