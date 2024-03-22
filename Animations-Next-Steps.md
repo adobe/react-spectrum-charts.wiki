@@ -18,8 +18,8 @@ The following code is the most important part of the spec:
     {
       "name": "timerValue",
       "value": "0",
-      "on": [{"events": "timer{16}", "update": "min(1, timerValue + (1 / 60))"}] // 1 second timer duration
-    }
+      "on": [{"events": "timer{16}", "update": "min(1, timerValue + (1 / 60))"}] // 1 second timer duration (60 fps)
+   }
   ],
 ```
 ```json
