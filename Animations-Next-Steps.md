@@ -58,4 +58,6 @@ The developer explored two approaches for opacity animations:
 
 ### Linear Timer with Vega Scale scaling
 
+weakness: scales aren't as smooth as as-needed easing multiplication
+
 ### Linear Timer with As-Needed Easing Multiplication
