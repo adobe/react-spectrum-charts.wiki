@@ -48,6 +48,9 @@ This approach also supports inline ternary operators.  So, we can easily impleme
 
 Overall, this approach is simpler and more powerful than the previous approach.
 
+### Drawbacks of Linear Timer with As-Needed Easing Multiplication
+* In the Vega specs shown above, the linear timer starts at 0 when the spec loads.  So if the spec is ever modified, it will re-animate.  Any implementation of spec-based interactivity (like highlighting line points) must intentionally work around resetting the animation timer.
+
 ## 👻 Opacity animations
 two opacity approaches
 
