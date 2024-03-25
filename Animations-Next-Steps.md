@@ -66,3 +66,7 @@ The developer explored two approaches for opacity animations:
 weakness: scales aren't as smooth as as-needed easing multiplication
 
 ### Linear Timer with As-Needed Easing Multiplication
+
+## 🎛️ Animations from y-axis
+
+### TODO
