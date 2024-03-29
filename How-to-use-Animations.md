@@ -4,10 +4,9 @@
 Animations have been implemented for **bar, line and area charts.**
 These animations include animation from zero on initialization and rendering, as well as transitions outlining changes in the _data_ property that are similar enough to what the previous data was before, as well as opacity animations.
 
-
-
-
-
+</br>
+</br>
+</br>
 ### Transitional Animations
 
 ![Animation](https://github.com/adobe/react-spectrum-charts/assets/77422282/ab0124b6-1fcf-4577-ad6f-951291632fa5)
@@ -17,10 +16,9 @@ In order for transitions between data to be animated, the two datasets **must** 
 
 ![DataTransition](https://github.com/adobe/react-spectrum-charts/assets/77422282/afb85d3d-2c9c-46c6-a7ed-815db4a3a262)
 
-
-
-
-
+</br>
+</br>
+</br>
 ### Chart Opacity
 
 **Opacity animations** are implemented by default. If hover properties are defined, initially hovering over a section of the graph will cause the others' opacity to fade out. Hovering over sections within the graph will not cause the animation to retrigger, but moving outside of the hover area and back in will reanimate opacity. This is also enabled for legend configurations with hover enabled. 
