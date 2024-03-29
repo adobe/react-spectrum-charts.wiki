@@ -8,3 +8,10 @@ Animations are declared on a **chart-by-chart basis** with the **animations** pr
 In order for transitions between data to be animated, the two datasets **must** be fully equal in terms of their _dimension scale_ (this is usually the x-axis, but can be explicitly defined as a chart prop). 
 
 **Opacity animations** are implemented by default. If hover properties are defined, initially hovering over a section of the graph will cause the others' opacity to fade out. Hovering over sections within the graph will not cause the animation to retrigger, but moving outside of the hover area and back in will reanimate opacity. This is also enabled for legend configurations with hover enabled. 
+
+![LegendHover](https://github.com/adobe/react-spectrum-charts/assets/77422282/211c9de4-ad05-429b-96aa-abe2b26036e2)
+
+![OpacityHover](https://github.com/adobe/react-spectrum-charts/assets/77422282/6b461621-c766-46a7-8a82-6fe4b2c734e0)
+
+![TrendlineLegendAndHover](https://github.com/adobe/react-spectrum-charts/assets/77422282/0d3c9866-8aaa-463e-808e-7f5d2c9412bc)
+
