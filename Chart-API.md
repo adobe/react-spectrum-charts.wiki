@@ -268,8 +268,8 @@ const timeLocale: TimeLocale = {
 	<tr>
 		<td>animations</td>
 		<td>boolean</td>
-		<td>-</td>
-		<td>Whether or not to include initial, dataset transition, and opacity animations in bar, area, and line charts. Animations are on by default. Explicitly define this prop as **false** to disable them.</td>
+		<td>–</td>
+		<td>Whether or not to include initial, dataset transition, and opacity animations in bar, area, and line charts. Animations are on by default. Explicitly define this prop as false to disable them.</td>
 	</tr>
         <tr>
             <td>children*</td>
