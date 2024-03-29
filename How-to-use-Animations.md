@@ -4,16 +4,15 @@
 Animations have been implemented for **bar, line and area charts.**
 These animations include animation from zero on initialization and rendering, as well as transitions outlining changes in the _data_ property that are similar enough to what the previous data was before, as well as opacity animations.
 
+Animations are declared on a **chart-by-chart basis** with the **animations** prop. Animations are enabled by default.
+
+![animations prop](https://github.com/adobe/react-spectrum-charts/assets/77422282/c2ba341b-729e-4a8d-ae72-bfb7721a75e8)
+
 <br></br>
 <br></br>
 
 ### Transitional Animations
 
-![animations prop](https://github.com/adobe/react-spectrum-charts/assets/77422282/c2ba341b-729e-4a8d-ae72-bfb7721a75e8)
-
-<br></br>
-
-Animations are declared on a **chart-by-chart basis** with the **animations** prop. Animations are enabled by default.
 In order for transitions between data to be animated, the two datasets **must** be fully equal in terms of their _dimension scale_ (this is usually the x-axis, but can be explicitly defined as a chart prop). If they aren't similar enough, animation happens from zero.
 
 <br></br>
