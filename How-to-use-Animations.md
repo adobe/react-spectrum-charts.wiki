@@ -9,7 +9,6 @@ Animations are declared on a **chart-by-chart basis** with the **animations** pr
 ![animations prop](https://github.com/adobe/react-spectrum-charts/assets/77422282/c2ba341b-729e-4a8d-ae72-bfb7721a75e8)
 
 <br></br>
-<br></br>
 
 ### Transitional Animations
 
@@ -21,7 +20,6 @@ In order for transitions between data to be animated, the two datasets **must** 
 
 ![DataTransition](https://github.com/adobe/react-spectrum-charts/assets/77422282/afb85d3d-2c9c-46c6-a7ed-815db4a3a262)
 
-<br></br>
 <br></br>
 
 ### Chart Opacity
