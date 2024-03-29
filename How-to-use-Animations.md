@@ -9,7 +9,7 @@ These animations include animation from zero on initialization and rendering, as
 
 ### Transitional Animations
 
-![Animation](https://github.com/adobe/react-spectrum-charts/assets/77422282/ab0124b6-1fcf-4577-ad6f-951291632fa5)
+![animations prop](https://github.com/adobe/react-spectrum-charts/assets/77422282/c2ba341b-729e-4a8d-ae72-bfb7721a75e8)
 
 <br></br>
 
@@ -17,6 +17,8 @@ Animations are declared on a **chart-by-chart basis** with the **animations** pr
 In order for transitions between data to be animated, the two datasets **must** be fully equal in terms of their _dimension scale_ (this is usually the x-axis, but can be explicitly defined as a chart prop). If they aren't similar enough, animation happens from zero.
 
 <br></br>
+
+![Animation](https://github.com/adobe/react-spectrum-charts/assets/77422282/ab0124b6-1fcf-4577-ad6f-951291632fa5)
 
 ![DataTransition](https://github.com/adobe/react-spectrum-charts/assets/77422282/afb85d3d-2c9c-46c6-a7ed-815db4a3a262)
 
