@@ -1,1 +1,1 @@
-@adobe/react-spectrum-charts - Adobe 2023
+@adobe/react-spectrum-charts - Adobe 2024
