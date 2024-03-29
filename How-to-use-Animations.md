@@ -4,7 +4,7 @@
 Animations have been implemented for **bar, line and area charts.**
 These animations include animation from zero on initialization and rendering, as well as transitions outlining changes in the _data_ property that are similar enough to what the previous data was before, as well as opacity animations.
 
-Animations are declared on a **chart-by-chart basis** with the **animations** prop. Animations are enabled by default.
+Animations are declared on a **chart-by-chart basis** with the **animations** prop. Animations are **enabled** by default.
 
 ![animations prop](https://github.com/adobe/react-spectrum-charts/assets/77422282/c2ba341b-729e-4a8d-ae72-bfb7721a75e8)
 
