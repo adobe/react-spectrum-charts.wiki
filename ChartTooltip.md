@@ -17,13 +17,14 @@ Tooltips should only use plain html without any interactive elements. It's not p
 ### Tooltip disabled for some data
 ```
 const data = [
-  /* Tooltip _will not_ be shown for first two values */
+  /* Tooltip _will not_ be shown when disableTooltip is truthy */
   { value: 10, disableTooltip: true },
   { value: 20, disableTooltip: 'a string' },
-  /* Tooltip _will_ be shown for last two values */
+  /* Tooltip _will_ be shown when disableTooltip is not truthy */
   { value: 30, disableTooltip: false },
   { value: 40  },
 ];
+
 <Chart data={data} >
     <Bar>
         <ChartTooltip excludeDataKey="disableTooltip">
