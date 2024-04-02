@@ -2,6 +2,8 @@ The `ChartTooltip` component is used to setup hover tooltips for data on the cha
 
 Tooltips should only use plain html without any interactive elements. It's not possible to click on any elements of a tooltip. If you need interactive elements like buttons, those should be added to the `ChartPopover`.
 
+## Examples
+
 ```
 <Chart data={data} >
     <Bar>
@@ -12,7 +14,25 @@ Tooltips should only use plain html without any interactive elements. It's not p
 </Chart>
 ```
 
-### Props
+### Tooltip disabled for some data
+```
+const data = [
+  /* No tooltip will be shown for first two values */
+  { value: 10, disableTooltip: true },
+  { value: 20, disableTooltip: '20' },
+  { value: 30, disableTooltip: false },
+  { value: 40  },
+];
+<Chart data={data} >
+    <Bar>
+        <ChartTooltip>
+            {datum => <div>Value: {datum.value}<div>}
+        </ChartTooltip>
+    </Bar>
+</Chart>
+```
+
+## Props
 
 <table>
   <thead>
