@@ -30,5 +30,11 @@ Tooltips should only use plain html without any interactive elements. It's not p
       <td>–</td>
       <td>Sets what is displayed by the tooltip. Supplies the datum for the value(s) that is currently hovered and expects a ReactElement to be returned.</td>
     </tr>
+    <tr>
+      <td>excludeDataKey</td>
+      <td>string</td>
+      <td>–</td>
+      <td>When present, points in the chart data where the value for `excludeDataKey` is truthy will not be interactable and will not display a tooltip.</td>
+    </tr>
   </tbody>
 </table>
