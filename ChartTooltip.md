@@ -20,7 +20,7 @@ const data = [
   /* Tooltip will not be shown when disableTooltip is truthy */
   { value: 10, disableTooltip: true },
   { value: 20, disableTooltip: 'a string' },
-  /* Tooltip will be shown when disableTooltip is not truthy */
+  /* Tooltip will be shown when disableTooltip is falsy */
   { value: 30, disableTooltip: false },
   { value: 40  },
 ];
