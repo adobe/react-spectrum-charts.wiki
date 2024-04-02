@@ -17,10 +17,10 @@ Tooltips should only use plain html without any interactive elements. It's not p
 ### Tooltip disabled for some data
 ```
 const data = [
-  /* Tooltip _will not_ be shown when disableTooltip is truthy */
+  /* Tooltip will not be shown when disableTooltip is truthy */
   { value: 10, disableTooltip: true },
   { value: 20, disableTooltip: 'a string' },
-  /* Tooltip _will_ be shown when disableTooltip is not truthy */
+  /* Tooltip will be shown when disableTooltip is not truthy */
   { value: 30, disableTooltip: false },
   { value: 40  },
 ];
