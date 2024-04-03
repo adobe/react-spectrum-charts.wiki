@@ -34,3 +34,10 @@ In order for transitions between data to be animated, the two datasets **must** 
 
 ![TrendlineLegendAndHover](https://github.com/adobe/react-spectrum-charts/assets/77422282/0d3c9866-8aaa-463e-808e-7f5d2c9412bc)
 
+### Limitations
+
+Currently, the highlight and tooltip are disabled while transitional animations are finishing. There is a small limitation in that if you are already hovering over a point when the animation is completing, you must move to another point and then back for the highlighted data to appear. Here is an example: 
+
+![DisabledTooltipAndHighlight](https://github.com/adobe/react-spectrum-charts/assets/77422282/9b80b304-54f0-4383-9f03-dc2621598676)
+
+
