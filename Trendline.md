@@ -112,6 +112,12 @@ For this example, the granularity of the data would be in days.
             <td>Whether the trendline should only be visible when hovering over the parent line.</td>
         </tr>
         <tr>
+            <td>excludeDataKeys</td>
+            <td>string[]</td>
+            <td>-</td>
+            <td>If a chart datum has a truthy value for any of these keys, it will not be included in the trendline calculation.</td>
+        </tr>
+        <tr>
             <td>highlightRawPoint</td>
             <td>boolean</td>
             <td>false</td>
