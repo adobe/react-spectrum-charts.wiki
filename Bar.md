@@ -147,6 +147,12 @@ If you only have one series in your data, both the `type` and `color` props can 
             <td>Defines the padding around each bar within a group of bars. Allows setting different paddings between grouped and non-grouped bars. A groupedPadding of 0 will result in 0px between bars. For more details, see the <a href="https://vega.github.io/vega/docs/scales/#band">Vega band scale docs</a>.</td>
         </tr>
         <tr>
+            <td>hasSquareCorners</td>
+            <td>boolean</td>
+            <td>-</td>
+            <td>Forces bars to be square on top instead of using default rounded corners.</td>
+        </tr>
+        <tr>
             <td>name</td>
             <td>string</td>
             <td>–</td>
