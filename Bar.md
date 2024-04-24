@@ -149,7 +149,7 @@ If you only have one series in your data, both the `type` and `color` props can 
         <tr>
             <td>hasSquareCorners</td>
             <td>boolean</td>
-            <td>-</td>
+            <td>false</td>
             <td>Forces bars to be square on top instead of using default rounded corners.</td>
         </tr>
         <tr>
