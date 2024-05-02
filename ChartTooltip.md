@@ -3,7 +3,9 @@ The `ChartTooltip` component is used to setup hover tooltips for data on the cha
 Tooltips should only use plain html without any interactive elements. It's not possible to click on any elements of a tooltip. If you need interactive elements like buttons, those should be added to the `ChartPopover`.
 
 ## Examples
+
 ### Basic
+
 ```
 <Chart data={data} >
     <Bar>
@@ -15,6 +17,7 @@ Tooltips should only use plain html without any interactive elements. It's not p
 ```
 
 ### Tooltip disabled for some data
+
 ```
 const data = [
   /* Tooltip will not be shown when disableTooltip is truthy */
@@ -57,6 +60,12 @@ const data = [
       <td>string</td>
       <td>–</td>
       <td>When present, points in the chart data where the value for `excludeDataKey` is truthy will not be interactable and will not display a tooltip.</td>
+    </tr>
+    <tr>
+      <td>highlightBy</td>
+      <td>'item' | 'dimension' | 'series' | string[]</td>
+      <td>'item'</td>
+      <td>Specfies which marks on the parent should be highlighted on hover. For example if set to `dimension`, when a user hovers a mark, it will highlight all marks with the same dimension value.<br/>If an array of strings is provided, each of those key will be used to find other marks that match and should be highlighted. For example, if `highlightBy` is set to `['company', 'quarter']`, when a mark is hovered, all marks with the same company and quarter values will be highlighted.</td>
     </tr>
   </tbody>
 </table>
