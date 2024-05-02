@@ -119,9 +119,9 @@ The following are semantically equivalent: [{value: 2, label: 2, align: 'center'
         </tr>
         <tr>
             <td>title</td>
-            <td>string</td>
+            <td>string | string[]</td>
             <td>–</td>
-            <td>Sets the axis title.</td>
+            <td>Sets the axis title. If an array of strings is provided, each string will render on a new line.</td>
         </tr>
         <tr>
             <td>truncateLabels</td>
