@@ -36,6 +36,10 @@
 
 ### [Title](https://github.com/adobe/react-spectrum-charts/wiki/Title)
 
+# Troubleshooting
+
+### [Troubleshooting](https://github.com/adobe/react-spectrum-charts/wiki/Troubleshooting)
+
 # Contributions
 
 ### [Developer Docs](https://github.com/adobe/react-spectrum-charts/wiki/Developer-Docs)
