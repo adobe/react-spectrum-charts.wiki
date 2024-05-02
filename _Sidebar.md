@@ -38,7 +38,7 @@
 
 # Troubleshooting
 
-### [Troubleshooting](https://github.com/adobe/react-spectrum-charts/wiki/Troubleshooting)
+### [Troubleshooting](https://github.com/adobe/react-spectrum-charts/wiki/Troubleshooting-Guide)
 
 # Contributions
 
