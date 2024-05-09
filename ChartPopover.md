@@ -59,7 +59,7 @@ The `ChartPopover` uses the react-spectrum [Dialog](https://react-spectrum.adobe
       <td>height</td>
       <td>number | 'auto'</td>
       <td>'auto'</td>
-      <td>Sets the width of the popover. `auto` will fit the contents plus any padding.</td>
+      <td>Sets the height of the popover. `auto` will fit the contents plus any padding.</td>
     </tr>
     <tr>
       <td>minHeight</td>
