@@ -1,6 +1,6 @@
 # Build Powerful and Compelling Charts in your React App with Ease
 
-Data visualizations are a powerful tool that empower us to digest data in a way that nothing else can. Well-executed data visualizations can enhance the experience and engagement of your app by helping your users connect with the data and draw actionable insights. Unfortunately, implementing an effective visualization in web development is far from trivial.
+Data visualizations are a versatile tool that empower us to digest data in a way that nothing else can. Well-executed data visualizations can enhance the experience and engagement of your app by helping your users connect with the data and draw actionable insights. Unfortunately, implementing an effective visualization in web development is far from trivial.
 
 The most prolific charting library in web is [D3.js](https://d3js.org/) created by Mike Bostock. It is an incredibly powerful library but, it is also very low-level. Working with D3.js is very involved and requires the developer to have some understanding of the grammar of graphics. D3.js is also unopinionated and open ended so implementing an effective chart requires the developer to understand charting best practices.
 
