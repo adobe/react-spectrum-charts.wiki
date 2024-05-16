@@ -2,7 +2,7 @@
 
 Data visualizations are a versatile tool that empower us to digest data in a way that nothing else can. Well-executed data visualizations can enhance the experience and engagement of your app by helping your users connect with the data and draw actionable insights. Unfortunately, implementing an effective visualization in web development is far from trivial.
 
-The most prolific charting library in web is [D3.js](https://d3js.org/) created by Mike Bostock. It is an incredibly powerful library but, it is also very low-level. Working with D3.js is very involved and requires the developer to have some understanding of the grammar of graphics. D3.js is also unopinionated and open ended so implementing an effective chart requires the developer to understand charting best practices.
+The most prolific charting library in web is [D3.js](https://d3js.org/) created by Mike Bostock. It is an incredibly powerful library but, it is also low-level. Working with D3.js is involved and requires the developer to have some understanding of the grammar of graphics. D3.js is also unopinionated and open ended so implementing an effective chart requires the developer to understand charting best practices.
 
 There are many higher-level libraries (most of which are powered by D3.js) that abstract out some of the complexities mentioned above. Some of the popular ones are Chart.js, Highcharts, Recharts and Vega. These are great libraries that greatly simplify the chart building process.
 
