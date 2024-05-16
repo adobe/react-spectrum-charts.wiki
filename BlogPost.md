@@ -38,7 +38,9 @@ The API reads like how you would explain the chart to someone. For example, let�
 </Chart>
 ```
 
-Let's say you would also like x and y axes on the chart, simply add a couple and axes to component:
+[[/images/basicBar.png|Simple bar chart that plots users by operating system]]
+
+This is a great start but, let's say you would also like x and y axes on the chart. Simply add a couple and axis components:
 
 ```
 <Chart data={data}>
@@ -48,11 +50,13 @@ Let's say you would also like x and y axes on the chart, simply add a couple and
 </Chart>
 ```
 
+[[/images/fancyBar.png|Bar chart that plots users by operating system with axes]]
+
 ### Abstract what you don't care about, control what you do
 
-In the above example, there was no need to setup scales, calculate bandwidths or position text. All of that is handled by the library so that you don't have to. This does not mean that you have lost all control or that the library can only handle simple visualizations. Adobe Product Analytics uses React Spectrum Charts for all of it's visualizations, many of which are highly advanced.
+In the above example, there was no need to setup scales, calculate bandwidths or position text. All of that is handled by the library so that you don't have to. This does not mean that you have lost all control or that the library can only handle simple visualizations. Adobe Product Analytics uses React Spectrum Charts for all of it's visualizations, many of which are highly advanced (check out the examples section of [our stroybook](https://opensource.adobe.com/react-spectrum-charts/?path=/docs/rsc-chart-examples--docs)).
 
-We think through every aspect of the API thoroughly to give you just the right amount of control you need while making it so you don't need to configure things you don't need.
+We think through every aspect of the API thoroughly to give you just the right amount of control you need while not requiring you to configure things you don't need.
 
 ### Charting best practices at the foundation
 
@@ -84,7 +88,7 @@ This is just the starting point, and we are regularly adding more components and
 
 ## Try it out!
 
-React Spectrum Charts is open source and ready for you to use! You can use our [codesandbox template](https://codesandbox.io/p/sandbox/ts-react-spectrum-charts-dgrd62) to try out the library now. Check out [our documentation](https://github.com/adobe/react-spectrum-charts/wiki) to learn more.
+React Spectrum Charts is open source and ready for you to use! You can use our [codesandbox template](https://codesandbox.io/p/sandbox/ts-react-spectrum-charts-dgrd62) to try out the library now. Check out [our documentation](https://github.com/adobe/react-spectrum-charts/wiki) and [our storybook](https://opensource.adobe.com/react-spectrum-charts) to learn more.
 
 We are excited to see what you build with React Spectrum Charts!
 
@@ -92,4 +96,6 @@ We are excited to see what you build with React Spectrum Charts!
 
 1. React Spectrum Charts Github – https://github.com/adobe/react-spectrum-charts
 2. React Spectrum Charts Documentation – https://github.com/adobe/react-spectrum-charts/wiki
-3. Spectrum Design Website - https://spectrum.adobe.com/
+3. React Spectrum Charts Storybook – https://opensource.adobe.com/react-spectrum-charts
+4. React Spectrum Charts Codesandbox Template – https://codesandbox.io/p/sandbox/ts-react-spectrum-charts-dgrd62
+5. Spectrum Design Website - https://spectrum.adobe.com/
