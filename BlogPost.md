@@ -2,6 +2,8 @@
 
 We are excited to introduce React Spectrum Charts, an intuitive charting library that empowers you to build impactful data visualizations.
 
+[[/images/penguins.png|Scatter plot of penguin beak dimensions by species and body mass]]
+
 ## Key Features
 
 - Intuitive: Developer experience comes first in the API design. The declarative API removes the need to understand advanced data visualization concepts. The code reads just like you would explain the chart to someone else.
