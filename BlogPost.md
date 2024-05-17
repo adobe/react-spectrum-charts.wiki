@@ -1,6 +1,6 @@
 # Build Powerful and Compelling Charts in your React App with Ease
 
-We are excited to introduce React Spectrum Charts, an intuitive data visualization library that empowers you to build impactful data visualizations.
+We are excited to introduce React Spectrum Charts, an intuitive charting library that empowers you to build impactful data visualizations.
 
 ## Key Features
 
