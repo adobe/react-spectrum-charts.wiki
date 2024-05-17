@@ -10,7 +10,7 @@ We are excited to introduce React Spectrum Charts, an intuitive charting library
 
 - Configurable: The component-based building blocks enable you to build the chart that solves your use case. The modular design makes it easy to compose complex visualizations with simple, easy to understand code.
 
-- Stunning: [Adobe's Spectrum design system](https://spectrum.adobe.com/) leverages data visualization research, user testing, and best practices to create charts that are equal parts form and function.
+- Rational: By leveraging Spectrum ([Adobe's Spectrum design system](https://spectrum.adobe.com/)) you get beautiful charts backed by research, user testing, and industry best practices.
 
 - International: Support for 30+ date/number locales so that your users can view their data in the format that they would expect.
 
@@ -18,11 +18,11 @@ We are excited to introduce React Spectrum Charts, an intuitive charting library
 
 Data visualizations are a versatile tool that empower us to digest data in a way that nothing else can. Well-executed data visualizations can enhance the experience and engagement of your app by helping your users connect with the data and draw actionable insights. Unfortunately, implementing an effective visualization in web development is far from trivial.
 
-The most prolific charting library in web is [D3.js](https://d3js.org/) created by Mike Bostock. It is an incredibly powerful library but, it is also low-level. Working with D3.js is involved and requires you to have some understanding of the grammar of graphics. D3.js is also unopinionated and open ended so implementing an effective chart requires you to understand charting best practices.
+The most prolific charting library in web is [D3.js](https://d3js.org/) created by Mike Bostock. It is an incredibly powerful library but, it is also low-level. Working with D3.js requires you to have some understanding of the grammar of graphics. D3.js is also unopinionated and open ended so implementing an effective chart requires you to understand charting best practices.
 
 There are many higher-level libraries (most of which are powered by D3.js) that abstract out some of the complexities mentioned above. Some of the popular ones are [Chart.js](https://www.chartjs.org/), [Highcharts](https://www.highcharts.com/), [Recharts](https://recharts.org/) and [Vega](https://vega.github.io/vega/). These are great libraries that simplify the chart building process.
 
-For Adobe Analytics, we found Vega to be a good balance of abstraction and control. However, developing a production-ready visualization typically required 1000+ lines of code. These visualizations were also not portable and still required the developer to understand the grammar of graphics and visualization best practices. No one on the team wanted to touch the visualization code after it was released.
+At Adobe, we found Vega to be a good balance of abstraction and control. However, developing a production-ready visualization typically required 1000+ lines of code. These visualizations were also not portable and still required the developer to understand the grammar of graphics and visualization best practices. No one on the team wanted to touch the visualization code after it was released.
 
 To solve these challenges, we built React Spectrum Charts.
 
@@ -58,7 +58,7 @@ This is a great start but let's say you would also like x and y axes on the char
 
 In the above example, there was no need to setup scales, calculate bandwidths or position text. All of that is handled by the library so that you don't have to. This does not mean that you have lost all control or that the library can only handle simple visualizations. Adobe Product Analytics uses React Spectrum Charts for all of its visualizations, many of which are highly advanced (check out the examples section of [our storybook](https://opensource.adobe.com/react-spectrum-charts/?path=/docs/rsc-chart-examples--docs)).
 
-We think through every aspect of the API thoroughly to give you just the right amount of control you need while not requiring you to configure things you shouldn't have to worry about.
+We think through every aspect of the API to give you just the right amount of control you need while not requiring you to configure things you shouldn't have to worry about.
 
 ### Charting best practices at the foundation
 
@@ -86,9 +86,9 @@ We started out by building the most common chart types and fundamental chart bui
 - Tooltip
 - Trendline
 
-For the full list of supported components, check out [our documentation](https://github.com/adobe/react-spectrum-charts/wiki)!
+For the full list of supported components, check out [our documentation](https://github.com/adobe/react-spectrum-charts/wiki).
 
-This is just the starting point, and we are regularly adding more components and features.
+We're just getting started – stay tuned for upcoming components and features.!
 
 ## Try it out!
 
