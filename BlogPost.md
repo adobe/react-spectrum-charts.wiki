@@ -6,13 +6,13 @@ We are excited to introduce React Spectrum Charts, an intuitive charting library
 
 ## Key Features
 
-- Intuitive: Developer experience comes first in the API design. The declarative API removes the need to understand advanced data visualization concepts. The code reads just like you would explain the chart to someone else.
+- **Intuitive**: Developer experience comes first in the API design. The declarative API removes the need to understand advanced data visualization concepts. The code reads just like you would explain the chart to someone else.
 
-- Configurable: The component-based building blocks enable you to build the chart that solves your use case. The modular design makes it easy to compose complex visualizations with simple, easy to understand code.
+- **Configurable**: The component-based building blocks enable you to build the chart that solves your use case. The modular design makes it easy to compose complex visualizations with simple, easy to understand code.
 
-- Rational: By leveraging Spectrum ([Adobe's Spectrum design system](https://spectrum.adobe.com/)) you get beautiful charts backed by research, user testing, and industry best practices.
+- **Rational**: By leveraging Spectrum ([Adobe's Spectrum design system](https://spectrum.adobe.com/)) you get beautiful charts backed by research, user testing, and industry best practices.
 
-- International: Support for 30+ date/number locales so that your users can view their data in the format that they would expect.
+- **International**: Support for 30+ date/number locales so that your users can view their data in the format that they would expect.
 
 ## Motivation
 
