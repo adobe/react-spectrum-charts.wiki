@@ -6,7 +6,7 @@ We are excited to introduce React Spectrum Charts, an intuitive charting library
 
 - Intuitive: Developer experience comes first in the API design. The declarative API removes the need to understand advanced data visualization concepts. The code reads just like you would explain the chart to someone else.
 
-- Configurable: The component based building blocks enable you to build the chart that solves your use case. The modular design makes it easy to compose complex visualizations with simple, easy to understand code.
+- Configurable: The component-based building blocks enable you to build the chart that solves your use case. The modular design makes it easy to compose complex visualizations with simple, easy to understand code.
 
 - Stunning: [Adobe's Spectrum design system](https://spectrum.adobe.com/) leverages data visualization research, user testing, and best practices to create charts that are equal parts form and function.
 
@@ -40,7 +40,7 @@ The API reads like how you would explain the chart to someone. For example, letâ
 
 [[/images/basicBar.png|Simple bar chart that plots users by operating system]]
 
-This is a great start but, let's say you would also like x and y axes on the chart. Simply add a couple and axis components:
+This is a great start but let's say you would also like x and y axes on the chart. Simply add a couple and axis components:
 
 ```
 <Chart data={data}>
@@ -54,7 +54,7 @@ This is a great start but, let's say you would also like x and y axes on the cha
 
 ### Abstract what you don't care about, control what you do
 
-In the above example, there was no need to setup scales, calculate bandwidths or position text. All of that is handled by the library so that you don't have to. This does not mean that you have lost all control or that the library can only handle simple visualizations. Adobe Product Analytics uses React Spectrum Charts for all of it's visualizations, many of which are highly advanced (check out the examples section of [our storybook](https://opensource.adobe.com/react-spectrum-charts/?path=/docs/rsc-chart-examples--docs)).
+In the above example, there was no need to setup scales, calculate bandwidths or position text. All of that is handled by the library so that you don't have to. This does not mean that you have lost all control or that the library can only handle simple visualizations. Adobe Product Analytics uses React Spectrum Charts for all of its visualizations, many of which are highly advanced (check out the examples section of [our storybook](https://opensource.adobe.com/react-spectrum-charts/?path=/docs/rsc-chart-examples--docs)).
 
 We think through every aspect of the API thoroughly to give you just the right amount of control you need while not requiring you to configure things you shouldn't have to worry about.
 
