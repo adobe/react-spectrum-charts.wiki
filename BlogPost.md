@@ -88,7 +88,7 @@ We started out by building the most common chart types and fundamental chart bui
 
 For the full list of supported components, check out [our documentation](https://github.com/adobe/react-spectrum-charts/wiki).
 
-We're just getting started – stay tuned for upcoming components and features.!
+We’re just getting started – stay tuned for upcoming components and features!
 
 ## Try it out!
 
