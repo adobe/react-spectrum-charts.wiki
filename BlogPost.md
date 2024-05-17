@@ -74,7 +74,7 @@ We started out by building the most common chart types and fundamental chart bui
 - Line
 - Scatter
 
-### Suplementary Components
+### Supplementary Components
 
 - Annotation
 - Axis
