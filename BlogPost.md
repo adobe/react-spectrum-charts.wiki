@@ -10,13 +10,13 @@ We are excited to introduce React Spectrum Charts, an intuitive charting library
 
 - **Configurable**: The component-based building blocks enable you to build the chart that solves your use case. The modular design makes it easy to compose complex visualizations with simple, easy to understand code.
 
-- **Rational**: By leveraging Spectrum ([Adobe's Spectrum design system](https://spectrum.adobe.com/)) you get beautiful charts backed by research, user testing, and industry best practices.
+- **Proven**: By leveraging Spectrum ([Adobe's Spectrum design system](https://spectrum.adobe.com/)) you get beautiful charts backed by research, user testing, and industry best practices.
 
 - **International**: Support for 30+ date/number locales so that your users can view their data in the format that they would expect.
 
 ## Motivation
 
-Data visualizations are a versatile tool that empower us to digest data in a way that nothing else can. Well-executed data visualizations can enhance the experience and engagement of your app by helping your users connect with the data and draw actionable insights. Unfortunately, implementing an effective visualization in web development is far from trivial.
+Data visualizations are a versatile tool that empower us to comprehend data in a way that nothing else can. Well-executed data visualizations can enhance the experience and engagement of your app by helping your users connect with the data and draw actionable insights. Unfortunately, implementing an effective visualization in web development is far from trivial.
 
 The most prolific charting library in web is [D3.js](https://d3js.org/) created by Mike Bostock. It is an incredibly powerful library but, it is also low-level. Working with D3.js requires you to have some understanding of the grammar of graphics. D3.js is also unopinionated and open ended so implementing an effective chart requires you to understand charting best practices.
 
@@ -32,7 +32,7 @@ To solve these challenges, we built React Spectrum Charts.
 
 The primary focus of React Spectrum Charts is a clean and simple, declarative API. Complex visualization concepts and terms have been abstracted out.
 
-The API reads like how you would explain the chart to someone. For example, let’s say that you would like a Bar Chart that plots the number of users (`users` in your data) by operating system (`operatingSystem` in your data). The code for this in React Spectrum Charts would be as follows:
+The API reads like how you would explain the chart to someone. For example, let’s say that you would like a bar chart that plots the number of users (`users` in your data) by operating system (`operatingSystem` in your data). The code for this in React Spectrum Charts would be as follows:
 
 ```
 <Chart data={data}>
