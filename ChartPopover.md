@@ -73,5 +73,11 @@ The `ChartPopover` uses the react-spectrum [Dialog](https://react-spectrum.adobe
       <td>—</td>
       <td>Sets the maximum height of the popover in pixels.</td>
     </tr>
+    <tr>
+      <td>onOpenChange</td>
+      <td>(isOpen: boolean) => void</td>
+      <td>—</td>
+      <td>Handler that is called when the popover's open state changes</td>
+    </tr>
   </tbody>
 </table>
