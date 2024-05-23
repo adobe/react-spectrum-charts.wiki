@@ -74,10 +74,16 @@ The `ChartPopover` uses the react-spectrum [Dialog](https://react-spectrum.adobe
       <td>Sets the maximum height of the popover in pixels.</td>
     </tr>
     <tr>
+      <td>containerPadding</td>
+      <td>number</td>
+      <td>12</td>
+      <td>The placement padding that should be applied between the popover and its surrounding container.<br/>See <a href="https://react-spectrum.adobe.com/react-spectrum/DialogTrigger.html#container-padding">React Spectrum docs</a></td>
+    </tr>
+    <tr>
       <td>onOpenChange</td>
       <td>(isOpen: boolean) => void</td>
       <td>—</td>
-      <td>Handler that is called when the popover's open state changes</td>
+      <td>Handler that is called when the popover's open state changes.</td>
     </tr>
   </tbody>
 </table>
