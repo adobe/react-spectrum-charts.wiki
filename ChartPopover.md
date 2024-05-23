@@ -2,7 +2,7 @@ The `ChartPopover` component defines the popover that will appear when the user 
 
 You can add interactive elements like buttons to the popover.
 
-The `ChartPopover` uses the react-spectrum [Dialog](https://react-spectrum.adobe.com/react-spectrum/Dialog.html). Follow the react-spectrum [documentation](https://react-spectrum.adobe.com/react-spectrum/Dialog.html#content) to properly setup your dialog content.
+The `ChartPopover` uses the React Spectrum [Dialog](https://react-spectrum.adobe.com/react-spectrum/Dialog.html). Follow the React Spectrum [documentation](https://react-spectrum.adobe.com/react-spectrum/Dialog.html#content) to properly setup your dialog content.
 
 ```
 <Chart data={data} >
