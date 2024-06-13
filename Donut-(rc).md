@@ -1,10 +1,10 @@
-## ALPHA
+## RELEASE CANDIDATE
 
-Donut is currently in `alpha`. This means that the component, behavior and API are all subject to change. To use, you will need to import from `@adobe/react-spectrum-charts/alpha`.
+Donut is currently in `rc`. This means that the component, behavior and API are all subject to change. To use, you will need to import from `@adobe/react-spectrum-charts/rc`. If your app is bundled with `parcel`, check out the troubleshooting guide for details on how to setup your `package.json` so it will accept this style of import.
 
 ```
 import { Chart, ChartProps } from '@adobe/react-spectrum-charts';
-import { Donut } from '@adobe/react-spectrum-charts/alpha';
+import { Donut, DonutSummary, SegmentLabel } from '@adobe/react-spectrum-charts/alpha';
 ```
 
 # Donut
@@ -17,13 +17,11 @@ Unlike many other chart types, `Donut` only draws a single mark (arc) for a give
 
 ## Legend vs. direct labels
 
-A donut chart can display series labels directly next to each arc. This is the direct labels method. This method is great when there are fewer than 6 segments in your donut chart. If one of the segments of the pie chart is really thin (sliver), the direct label for that slice will be dropped.
+A donut chart can display series labels directly next to each arc using the `SegmentLabel` component. This is the direct labels method. This method is great when there are fewer than 6 segments in your donut chart. If one of the segments of the pie chart is really thin (sliver), the direct label for that slice will be dropped.
 
 It is also possible to label each series using a legend just like you would on any other chart type.
 
-You should not use direct labels and a legend as the information is redundant.
-
-The legend for a `Donut` can be displayed the traditional way, positioned next to the chart (`left`, `right`, `top`, or `bottom`). `Donut` also supports positioning the legend directly on the chart. For this, use `position="direct"` on the `Legend`. For other chart type, `direct` will be ignored and the legend will be positioned to the `right` instead.
+You should not use direct labels and a legend at the same time as the information is redundant.
 
 ![donutlegend](https://github.com/adobe/react-spectrum-charts/assets/29240999/185acb27-f47d-4e47-bbda-31fd383ebf80)
 
@@ -33,7 +31,9 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
 
 ```
 <Chart data={data}>
-    <Donut color="operatingSystem" metric="visitors" metricLabel="Visitors" />
+    <Donut color="operatingSystem" metric="visitors">
+        <DonutSummary label="Visitors" />
+    </Donut>
     <Legend title="Operating system" />
 </Chart>
 ```
@@ -44,7 +44,10 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
 
 ```
 <Chart data={data}>
-    <Donut series="operatingSystem" metric="visitors" metricLabel="Visitors" hasDirectLabels />
+    <Donut series="operatingSystem" metric="visitors" metricLabel="Visitors" hasDirectLabels>
+        <DonutSummary label="Visitors" />
+        <SegmentLabel percent value />
+    </Donut>
 </Chart>
 ```
 
@@ -64,9 +67,9 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
     <tbody>
         <tr>
             <td>children</td>
-            <td>ChartTooltip | ChartPopover</td>
+            <td>(ChartTooltip | ChartPopover | DonutSummary | SegmentLabel)[]</td>
             <td>–</td>
-            <td>Metric is required.</td>
+            <td>Defines the extra content associated to the Donut.</td>
         </tr>
         <tr>
             <td>color</td>
@@ -75,12 +78,6 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
             <td>The key in the data that defines what color that arc of the donut will be. This is not a color value itself but rather the key in the data that will map to the colors scale.
             <br/>
             For example: A donut chart that has a different color for each operating system, `color` would be set to the name of the key in the data that defines which operating system it is (color="operatingSystem").</td>
-        </tr>
-        <tr>
-            <td>hasDirectLabels</td>
-            <td>boolean</td>
-            <td>false</td>
-            <td>Sets if direct labels should be added to each donut segment.</td>
         </tr>
         <tr>
             <td>holeRatio</td>
@@ -105,12 +102,6 @@ The legend for a `Donut` can be displayed the traditional way, positioned next t
             <td>string</td>
             <td>'value'</td>
             <td>The key in the data that is used for the length of the arc.</td>
-        </tr>
-        <tr>
-            <td>metricLabel</td>
-            <td>string</td>
-            <td>–</td>
-            <td>Label text below the summary value in the center of the donut chart.</td>
         </tr>
         <tr>
             <td>startAngle</td>
