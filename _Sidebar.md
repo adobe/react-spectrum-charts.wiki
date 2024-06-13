@@ -12,7 +12,7 @@
 
 ### [Bar](https://github.com/adobe/react-spectrum-charts/wiki/Bar)
 
-### [Donut (alpha)](<https://github.com/adobe/react-spectrum-charts/wiki/Donut-(alpha)>)
+### [Donut (rc)](<https://github.com/adobe/react-spectrum-charts/wiki/Donut-(rc)>)
 
 ### [Line](https://github.com/adobe/react-spectrum-charts/wiki/Line)
 
