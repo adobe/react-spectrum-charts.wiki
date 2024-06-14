@@ -150,3 +150,54 @@ The `DonutSummay` component can be used to provide a total of the displayed metr
         </tr>
     </tbody>
 </table>
+
+## Segment Label
+
+The `SegmentLabel` component can be used to add labels to each segment of the donut.
+
+```
+<Chart {...chartProps}>
+    <Donut>
+        <SegemntLabel percent value valueFormat="shortNumber" />
+    </Donut>
+</Chart>
+```
+
+### Props
+
+<table>
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>type</th>
+            <th>default</th>
+            <th>description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>labelKey</td>
+            <td>string</td>
+            <td>–</td>
+            <td>Sets the key in the data that should be used for the label. </td>
+        </tr>
+        <tr>
+            <td>percent</td>
+            <td>boolean</td>
+            <td>false</td>
+            <td>Displays the percent of the total donut that the segment represents.</td>
+        </tr>
+        <tr>
+            <td>value</td>
+            <td>boolean</td>
+            <td>false</td>
+            <td>Displays the metric value of the donut that the segment represents.</td>
+        </tr>
+        <tr>
+            <td>valueFormat</td>
+            <td>'currency' | 'shortCurrency' | 'shortNumber' | 'standardNumber' | string</td>
+            <td>shortNumber</td>
+            <td>Sets the format for the segment metric value. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Number locale</a> will be applied to the number format. The following presets are also provided: currency ($2.50), shortCurrency ($20M), shortNumber (3B), standardNumber (2,500)</td>
+        </tr>
+    </tbody>
+</table>
