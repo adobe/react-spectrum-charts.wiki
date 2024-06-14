@@ -179,7 +179,7 @@ The `SegmentLabel` component can be used to add labels to each segment of the do
             <td>labelKey</td>
             <td>string</td>
             <td>–</td>
-            <td>Sets the key in the data that should be used for the label. </td>
+            <td>Sets the key in the data that should be used for the label. Defaults to the value of `color` on the parent Donut component.</td>
         </tr>
         <tr>
             <td>percent</td>
