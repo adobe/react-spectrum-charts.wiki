@@ -4,7 +4,7 @@ Donut is currently in `rc`. This means that the component, behavior and API are 
 
 ```
 import { Chart, ChartProps } from '@adobe/react-spectrum-charts';
-import { Donut, DonutSummary, SegmentLabel } from '@adobe/react-spectrum-charts/alpha';
+import { Donut, DonutSummary, SegmentLabel } from '@adobe/react-spectrum-charts/rc';
 ```
 
 # Donut
@@ -112,7 +112,7 @@ You should not use direct labels and a legend at the same time as the informatio
 
 ## Donut Summary
 
-The `DonutSummay` component can be used to provide a total of the displayed metric in the center of the donut.
+The `DonutSummary` component can be used to provide a total of the displayed metric in the center of the donut.
 
 ```
 <Chart {...chartProps}>
@@ -158,7 +158,7 @@ The `SegmentLabel` component can be used to add labels to each segment of the do
 ```
 <Chart {...chartProps}>
     <Donut>
-        <SegemntLabel percent value valueFormat="shortNumber" />
+        <SegmentLabel percent value valueFormat="shortNumber" />
     </Donut>
 </Chart>
 ```
