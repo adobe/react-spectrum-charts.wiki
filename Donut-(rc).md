@@ -23,8 +23,6 @@ It is also possible to label each series using a legend just like you would on a
 
 You should not use direct labels and a legend at the same time as the information is redundant.
 
-![donutlegend](https://github.com/adobe/react-spectrum-charts/assets/29240999/185acb27-f47d-4e47-bbda-31fd383ebf80)
-
 ## Examples
 
 ### Donut
@@ -38,20 +36,20 @@ You should not use direct labels and a legend at the same time as the informatio
 </Chart>
 ```
 
-![donut](https://github.com/adobe/react-spectrum-charts/assets/29240999/18a88077-29a3-4cab-b87c-cb26e160f254)
+[[/images/donutWithLegend.png|Donut with legend]]
 
 ### Direct labels
 
 ```
 <Chart data={data}>
-    <Donut series="operatingSystem" metric="visitors" metricLabel="Visitors" hasDirectLabels>
+    <Donut color="operatingSystem" metric="visitors">
         <DonutSummary label="Visitors" />
         <SegmentLabel percent value />
     </Donut>
 </Chart>
 ```
 
-![donutdirectlabels](https://github.com/adobe/react-spectrum-charts/assets/29240999/903ba2a0-c193-4461-82e2-10bc7ee6066f)
+[[/images/segmentLabel.png|Donut with labels on each segment]]
 
 ## Props
 
@@ -110,4 +108,45 @@ You should not use direct labels and a legend at the same time as the informatio
             <td>The start angle of the donut in radians.</td>
         </tr>
    </tbody>
+</table>
+
+## Donut Summary
+
+The `DonutSummay` component can be used to provide a total of the displayed metric in the center of the donut.
+
+```
+<Chart {...chartProps}>
+    <Donut>
+        <DonutSummary label="Visitors" />
+    </Donut>
+</Chart>
+```
+
+[[/images/donutSummary.png|Donut with a metric total and label in the center]]
+
+### Props
+
+<table>
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>type</th>
+            <th>default</th>
+            <th>description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>label</td>
+            <td>string</td>
+            <td>–</td>
+            <td>Metric label that gets placed below the metric total.</td>
+        </tr>
+        <tr>
+            <td>numberFormat</td>
+            <td>'currency' | 'shortCurrency' | 'shortNumber' | 'standardNumber' | string</td>
+            <td>shortNumber</td>
+            <td>Sets the format for the metric total. This format must be a <a href="https://d3js.org/d3-format#locale_format" target="_blank">d3-format specifier</a> (Example: '$.2f' = $5,432.10). <a href="https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#locale" target="_blank">Number locale</a> will be applied to the number format. The following presets are also provided: currency ($2.50), shortCurrency ($20M), shortNumber (3B), standardNumber (2,500)</td>
+        </tr>
+    </tbody>
 </table>
