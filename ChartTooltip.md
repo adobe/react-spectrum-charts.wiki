@@ -7,10 +7,10 @@ Tooltips should only use plain html without any interactive elements. It's not p
 ### Basic
 
 ```
-<Chart data={data} >
+<Chart data={data}>
     <Bar>
         <ChartTooltip>
-            {datum => <div>Average: {datum.average}<div>}
+            {datum => <div>Average: {datum.average}</div>}
         </ChartTooltip>
     </Bar>
 </Chart>
@@ -31,7 +31,7 @@ const data = [
 <Chart data={data} >
     <Bar>
         <ChartTooltip excludeDataKey="disableTooltip">
-            {datum => <div>Value: {datum.value}<div>}
+            {datum => <div>Value: {datum.value}</div>}
         </ChartTooltip>
     </Bar>
 </Chart>
