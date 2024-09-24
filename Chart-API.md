@@ -314,6 +314,12 @@ const timeLocale: TimeLocale = {
             <td>Chart description.</td>
         </tr>
         <tr>
+            <td>emptyStateText</td>
+            <td>string</td>
+            <td>No data found</td>
+            <td>Chart placeholder text that is displayed if the data array is empty. Be sure to localize this value.</td>
+        </tr>
+        <tr>
             <td>height</td>
             <td>number</td>
             <td>500</td>
