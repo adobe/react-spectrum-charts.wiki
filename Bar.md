@@ -1,4 +1,4 @@
-The `Bar` component is used to display bar charts. You can do [stacked](https://spectrum.adobe.com/page/bar-chart/#Stacked) or [dodged](https://spectrum.adobe.com/page/bar-chart/#Dodged) (grouped) bars as well as [vertical](https://spectrum.adobe.com/page/bar-chart/#Column-chart) or [horizontal](https://spectrum.adobe.com/page/bar-chart/#Bar-chart) orientation. It's also possible to define tooltips and on-click popovers for the bars using the `ChartTooltip` and `ChartPopover` components respectively as children.
+The `Bar` component is used to display bar charts. You can do [stacked](https://spectrum.adobe.com/page/bar-chart/#Stacked) or [dodged](https://spectrum.adobe.com/page/bar-chart/#Dodged) (grouped) bars as well as [vertical](https://spectrum.adobe.com/page/bar-chart/#Column-chart) or [horizontal](https://spectrum.adobe.com/page/bar-chart/#Bar-chart) orientation. It's also possible to define tooltips and on-click popovers for the bars using the `ChartTooltip` and `ChartPopover` components respectively as children. Trendlines can be added as well using the `Trendline` component as a child (only average and median methods are supported for bar).
 
 If you only have one series in your data, both the `type` and `color` props can be ignored.
 
@@ -122,7 +122,7 @@ If you only have one series in your data, both the `type` and `color` props can 
     <tbody>
         <tr>
             <td>children</td>
-            <td>ChartTooltip | ChartPopover</td>
+            <td>ChartTooltip | ChartPopover | Trendline</td>
             <td>–</td>
             <td>Optional elements that can be rendered within the chart.</td>
         </tr>
