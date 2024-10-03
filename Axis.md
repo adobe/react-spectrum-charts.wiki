@@ -47,7 +47,7 @@ The `Axis` component is used to display the axis, axis labels and grid marks. An
             <td>granularity</td>
             <td>'minute' | 'hour' | 'day' | 'week' | 'month' | 'quarter'</td>
             <td>'day'</td>
-            <td>Defines the granularity for axis labels. This is only valid for time trended charts.</td>
+            <td>Defines the granularity for axis labels. This is only valid for time trended charts or a linear axis where `labelFormat=duration`.</td>
         </tr>
         <tr>
             <td>grid</td>
@@ -71,7 +71,7 @@ The `Axis` component is used to display the axis, axis labels and grid marks. An
             <td>labelFormat</td>
             <td>'duration' | 'linear' | 'percentage' | 'time'</td>
             <td>–</td>
-            <td>Sets the format to display the labels in. `duration` will display seconds value in an HH:MM:SS format (ex: 3661 = 01:01:01).</td>
+            <td>Sets the format to display the labels in. `duration` will display seconds value in an HH:mm:ss format by default (ex: 3661 = 01:01:01). It is also possible to display `duration` labels in minutes (mm:ss) by setting `granularity` to `minute` (ex: 3661 = 61:01)</td>
         </tr>
         <tr>
             <td>labelOrientation</td>
