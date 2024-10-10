@@ -58,7 +58,7 @@ The solution to this is to trigger the analysis manually on your local machine. 
    [[/images/sonarCloud/sonarToken.png|SonarToken]]
 2. Paste the copied token into the `local.json` as the `"SONAR_TOKEN"`
 
-##### GITHUB_TOKEN
+#### GITHUB_TOKEN
 
 1. Go to [Github settings](https://github.com/settings/profile)
 2. Select "Developer settings" form the left navigation
