@@ -1,5 +1,3 @@
-# SonarCloud
-
 SonarCloud is our primary quality gate tool. It checks for each of the following:
 
 - Issues (previously called code smells)
@@ -11,7 +9,7 @@ A passing SonarCloud analysis is required as a milestone on all PRs before they 
 
 SonarCloud will run automatically (via Github actions) on all PRs that are from internal contributions (branches in the repo). SonarCloud will not run on PRs that come from external contributions (forked branch PRs).
 
-## SonarCloud on forked branch PRs
+# SonarCloud on forked branch PRs
 
 A forked branch PR can edit anything in the code base. This includes the Github action workflow files. This means that they could add things like `echo "${SONAR_TOKEN}"` to print the SonarCloud token to the console.
 
@@ -19,13 +17,13 @@ Because anyone can fork the repository and submit a PR, Github does not allow ac
 
 SonarCloud requires the `SONAR_TOKEN` in order to authenticate the project. This makes sense since SonarCloud is a paid service. Because of this, Sonar Cloud cannot run on forked branch PRs. Unfortunately, this is when we want the SonarCloud analysis the most!
 
-### So what do we do?
+## So what do we do?
 
 The solution to this is to trigger the analysis manually on your local machine. We can do this by pulling the forked pr code in and then running `yarn sonar`. This will install dependencies, run tests and execute the SonarCloud analysis. When complete, a full report will be available in the [SonarCloud project](https://sonarcloud.io/project/pull_requests_list?id=adobe_react-spectrum-charts).
 
-## Set up my machine to be able to run the SonarCloud analysis
+# Set up my machine to be able to run the SonarCloud analysis
 
-### Install the SonarScanner app
+## Install the SonarScanner app
 
 1. Go to [this page](https://sonarcloud.io/project/configuration/GitHubManual?id=adobe_react-spectrum-charts) and sign in
 2. For "What option best describes your project", select "Other (for JS, TS, Go, Python, PHP, ...)"
@@ -41,7 +39,7 @@ The solution to this is to trigger the analysis manually on your local machine. 
 10. Save and close the file and restart your terminal
 11. Verify that sonar-scanner is working by running `sonar-scanner -h` in your new terminal
 
-### Setup your `local.json`
+## Setup your `local.json`
 
 1. Add a file to the `react-spectrum-charts/` folder called `local.json`
 2. Paste the following contents into `local.json`
@@ -52,13 +50,13 @@ The solution to this is to trigger the analysis manually on your local machine. 
     }
    ```
 
-#### SONAR_TOKEN
+### SONAR_TOKEN
 
 1. Return to [this page](https://sonarcloud.io/project/configuration/GitHubManual?id=adobe_react-spectrum-charts) and copy the value of the sonar token
    [[/images/sonarCloud/sonarToken.png|SonarToken]]
 2. Paste the copied token into the `local.json` as the `"SONAR_TOKEN"`
 
-#### GITHUB_TOKEN
+### GITHUB_TOKEN
 
 1. Go to [Github settings](https://github.com/settings/profile)
 2. Select "Developer settings" form the left navigation
@@ -73,11 +71,11 @@ The solution to this is to trigger the analysis manually on your local machine. 
 
 NOTE: You will need to redo this step whenever your `GITHUB_TOKEN` expires.
 
-### Try it out!
+## Try it out!
 
 Pull in a branch that currently has an open PR for it and run `yarn sonar`. This will run all tests and then execute the sonar analysis.
 
-## Appendix
+# Appendix
 
 When I (@marshallpete) first ran into the issue where forked branch PRs cannot access the `SONAR_TOKEN`, I tried a workaround where we break the CI pipeline into two steps. The first just installs dependencies, builds, tests and then uploads the test coverage to an artifact.
 
