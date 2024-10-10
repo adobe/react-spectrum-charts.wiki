@@ -55,7 +55,7 @@ The solution to this is to trigger the analysis manually on your local machine. 
 #### SONAR_TOKEN
 
 1. Return to [this page](https://sonarcloud.io/project/configuration/GitHubManual?id=adobe_react-spectrum-charts) and copy the value of the sonar token
-   [[/images/sonarCloud/soanrToken.png|SonarToken]]
+   [[/images/sonarCloud/sonarToken.png|SonarToken]]
 2. Paste the copied token into the `local.json` as the `"SONAR_TOKEN"`
 
 ##### GITHUB_TOKEN
