@@ -76,3 +76,17 @@ NOTE: You will need to redo this step whenever your `GITHUB_TOKEN` expires.
 ### Try it out!
 
 Pull in a branch that currently has an open PR for it and run `yarn sonar`. This will run all tests and then execute the sonar analysis.
+
+## Appendix
+
+When I (@marshallpete) first ran into the issue where forked branch PRs cannot access the `SONAR_TOKEN`, I tried a workaround where we break the CI pipeline into two steps. The first just installs dependencies, builds, tests and then uploads the test coverage to an artifact.
+
+This would trigger a second action that would checkout the PR code, download the artifacts and use them to run the SonarCloud analysis.
+
+This worked because when you trigger an action off of the completion of another, it runs in the context of our repo. This means it has access to secrets and tokens and therefore can execute the SonarCloud analysis.
+
+The problem with this is it opened the repository up to a couple of vulnerabilities.
+
+A forked branch PR could modify the original build action and upload whatever artifacts they wanted. Then in the follow-up action, when these artifacts get downloaded, they could have malicious content in them, like bash scripts. This means a bad actor could run whatever bash scripts they wanted with full access to tokens and secrets.
+
+This is why we killed the follow up actions and have instead have implemented this method. By pulling the code into your own machine and manually triggering the analysis, there is no possiblity of malicious code running.
