@@ -19,9 +19,17 @@ SonarCloud requires the `SONAR_TOKEN` in order to authenticate the project. This
 
 ## So what do we do?
 
-The solution to this is to trigger the analysis manually on your local machine. We can do this by pulling the forked pr code in and then running `yarn sonar`. This will install dependencies, run tests and execute the SonarCloud analysis. When complete, a full report will be available in the [SonarCloud project](https://sonarcloud.io/project/pull_requests_list?id=adobe_react-spectrum-charts).
+The solution to this is to trigger the analysis manually on your local machine. Once your machine is setup (see instructions below), all you need to do is run the following:
+
+```
+yarn sonar-fork-pr <pr-number>
+```
+
+This will install dependencies, run tests and execute the SonarCloud analysis. When complete, a full report will be available in the [SonarCloud project](https://sonarcloud.io/project/pull_requests_list?id=adobe_react-spectrum-charts).
 
 # Set up my machine to be able to run the SonarCloud analysis
+
+All of the following steps only need to be done once except for the Github token which you'll need to refresh whenever it expires (you set the expiration).
 
 ## Install the SonarScanner app
 
@@ -34,10 +42,9 @@ The solution to this is to trigger the analysis manually on your local machine. 
 6. In a terminal, navigate to the new `sonar-scanner` folder and then navigate into the `/bin` folder
    - `cd ~/sonar-scanner-6.2.1.4610-macosx-x64/bin` (on my machine)
 7. Print out the current path by running `pwd` and copy the full path
-8. Run `open ~/.zshrc`
-9. In the `.zshrc` add `export PATH="MY_COPIED_PATH:$PATH"` where `MY_COPIED_PATH` is the path you copied to the clipboard on step 7.
-10. Save and close the file and restart your terminal
-11. Verify that sonar-scanner is working by running `sonar-scanner -h` in your new terminal
+8. Run `echo "export PATH="MY_COPIED_PATH:$PATH"" >> ~/.zshrc` where `MY_COPIED_PATH` is the path you copied to the clipboard on the previous step.
+9. Run `source ~/.zshrc` to apply the changes
+10. Verify that sonar-scanner is working by running `sonar-scanner -h` in your new terminal
 
 ## Setup your `local.json`
 
