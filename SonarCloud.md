@@ -25,7 +25,7 @@ The solution to this is to trigger the analysis manually on your local machine. 
 yarn sonar-fork-pr <pr-number>
 ```
 
-This will install dependencies, run tests and execute the SonarCloud analysis. When complete, a full report will be available in the [SonarCloud project](https://sonarcloud.io/project/pull_requests_list?id=adobe_react-spectrum-charts) and the SonarBot will upload the results summary to the PR and mark the sonar milestone as passed or failed.
+This will install dependencies, run tests and execute the SonarCloud analysis. When complete, a full report will be available in the [SonarCloud project](https://sonarcloud.io/project/pull_requests_list?id=adobe_react-spectrum-charts) and the SonarBot will upload the results summary to the PR and mark the sonar check as passed or failed.
 
 # Set up my machine to be able to run the SonarCloud analysis
 
