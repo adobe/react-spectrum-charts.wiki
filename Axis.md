@@ -294,6 +294,12 @@ A `ReferenceLine` can be used to add a vertical or horizontal line to a chart as
             <td>Sets the value on the axis that the reference line will be drawn at.</td>
         </tr>
         <tr>
+            <td>color</td>
+            <td>SpectrumColor | string</td>
+            <td>'gray-900</td>
+            <td>Sets the color of the reference line.</td>
+        </tr>
+        <tr>
             <td>icon</td>
             <td>SupportedIcon | string (svg path)</td>
             <td>–</td>
