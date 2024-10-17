@@ -296,7 +296,7 @@ A `ReferenceLine` can be used to add a vertical or horizontal line to a chart as
         <tr>
             <td>color</td>
             <td>SpectrumColor | string</td>
-            <td>'gray-900'</td>
+            <td>'gray-800'</td>
             <td>Sets the color of the reference line.</td>
         </tr>
         <tr>
@@ -306,10 +306,22 @@ A `ReferenceLine` can be used to add a vertical or horizontal line to a chart as
             <td>Adds an icon on the axis for the reference line. Either the name of a supported svg icon can be provided or an svg path string can be provided. For correct sizing, custom svg paths should be defined within a square bounding box with coordinates ranging from -1 to 1 along both the x and y dimensions.</td>
         </tr>
         <tr>
+            <td>iconColor</td>
+            <td>SpectrumColor | string</td>
+            <td>'gray-800'</td>
+            <td>Sets the color of the icon.</td>
+        </tr>
+        <tr>
             <td>label</td>
             <td>string</td>
             <td>–</td>
             <td>Adds a text label on the axis for the reference line. This will be positioned outside of the icon if both an icon and a label are provided (e.g., beneath the icon if the axis `position` is `bottom`, left of the icon if the axis `position` is `left`).</td>
+        </tr>
+        <tr>
+            <td>labelColor</td>
+            <td>SpectrumColor | string</td>
+            <td>'gray-800'</td>
+            <td>Sets the color of the label.</td>
         </tr>
         <tr>
             <td>labelFontWeight</td>
