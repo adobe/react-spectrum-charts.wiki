@@ -330,6 +330,12 @@ A `ReferenceLine` can be used to add a vertical or horizontal line to a chart as
             <td>Sets the font weight of the label.</td>
         </tr>
         <tr>
+            <td>layer</td>
+            <td>'back' | 'front'</td>
+            <td>'front'</td>
+            <td>Sets the layer that the reference line gets drawn on. If set to `back`, the reference line will be drawn behind all data marks (bars, lines, etc.). If `front`, the reference line will be drawn in front of all data marks.</td>
+        </tr>
+        <tr>
             <td>position</td>
             <td>'before' | 'after' | 'center'</td>
             <td>'center'</td>
