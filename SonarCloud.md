@@ -15,7 +15,7 @@ A forked branch PR can edit anything in the code base. This includes the Github 
 
 Because anyone can fork the repository and submit a PR, Github does not allow access to any of the tokens or secrets on actions that are triggered from forked branch PR.
 
-SonarCloud requires the `SONAR_TOKEN` in order to authenticate the project. This makes sense since SonarCloud is a paid service. Because of this, Sonar Cloud cannot run on forked branch PRs. Unfortunately, this is when we want the SonarCloud analysis the most!
+SonarCloud requires the `SONAR_TOKEN` to authenticate the project. Because of this, Sonar Cloud cannot run on forked branch PRs. Unfortunately, this is when we want the SonarCloud analysis the most!
 
 ## So what do we do?
 
