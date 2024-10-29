@@ -18,7 +18,7 @@
 
 ### [Scatter](https://github.com/adobe/react-spectrum-charts/wiki/Scatter)
 
-### [BigNumber](https://github.com/adobe/react-spectrum-charts/wiki/Big-Number-(rc))
+### [BigNumber (rc)](https://github.com/adobe/react-spectrum-charts/wiki/Big-Number-(rc))
 
 **Supplemental Chart Components**
 
