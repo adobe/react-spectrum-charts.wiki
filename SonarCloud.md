@@ -42,7 +42,7 @@ All of the following steps only need to be done once except for the Github token
 6. In a terminal, navigate to the new `sonar-scanner` folder and then navigate into the `/bin` folder
    - `cd ~/sonar-scanner-6.2.1.4610-macosx-x64/bin` (on my machine)
 7. Print out the current path by running `pwd` and copy the full path
-8. Add this export to your `.zshrc` `export PATH="MY_COPIED_PATH:$PATH"` where `MY_COPIED_PATH` is the path you copied to the clipboard on the previous step. A quick way to do this is with `echo "export PATH="MY_COPIED_PATH:$PATH"" >> ~/.zshrc`
+8. Add this export to your `.zshrc`, `export PATH="MY_COPIED_PATH:$PATH"`, where `MY_COPIED_PATH` is the path you copied to the clipboard on the previous step. A quick way to do this is with `echo "export PATH="MY_COPIED_PATH:$PATH"" >> ~/.zshrc`
 9. Run `source ~/.zshrc` to apply the changes
 10. Verify that sonar-scanner is working by running `sonar-scanner -h` in your new terminal
 
