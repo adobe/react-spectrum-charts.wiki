@@ -18,6 +18,8 @@
 
 ### [Scatter](https://github.com/adobe/react-spectrum-charts/wiki/Scatter)
 
+### [BigNumber](https://github.com/adobe/react-spectrum-charts/wiki/Big-Number-(rc))
+
 **Supplemental Chart Components**
 
 ### [ChartPopover](https://github.com/adobe/react-spectrum-charts/wiki/ChartPopover)
