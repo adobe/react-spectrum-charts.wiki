@@ -52,7 +52,7 @@ The `Legend` component is used to display a legend for the visualization.
       <td>labelLimit</td>
       <td>number</td>
       <td>184</td>
-      <td>Max width in pixels before truncating a legend label</td>
+      <td>Max width in pixels before truncating a legend label.</td>
     </tr>
     <tr>
       <td>legendLabels</td>
