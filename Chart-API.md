@@ -406,6 +406,18 @@ const timeLocale: TimeLocale = {
             <td>Sets the chart title. If the Title component is used to define the chart title, that will overwrite this prop.</td>
         </tr>
         <tr>
+            <td>tooltipAnchor</td>
+            <td>'cursor' | 'mark'</td>
+            <td>'cursor'</td>
+            <td>Sets the chart title. If the Title component is used to define the chart title, that will overwrite this prop.</td>
+        </tr>
+        <tr>
+            <td>tooltipPlacement</td>
+            <td>'top' | 'bottom' | 'left' | 'right'</td>
+            <td>'top'</td>
+            <td>The placement of the tooltip with respect to the mark. Only applicable if `tooltipAnchor = 'mark'`.</td>
+        </tr>
+        <tr>
             <td>width</td>
             <td>number | 'auto' | string // percentage format (/^\d+%$/)</td>
             <td>'auto'</td>
