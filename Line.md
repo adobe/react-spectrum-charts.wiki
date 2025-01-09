@@ -68,6 +68,12 @@ The `Line` component is used to display line charts. You can specify the type of
             <td>Line name. Useful for if you need to traverse the chart object to find this line.</td>
         </tr>
         <tr>
+            <td>onClick</td>
+            <td>(item: Datum) => void</td>
+            <td>-</td>
+            <td>A callback function that will be called when the user clicks on a point on the line. Providing this prop will enable the vertical line rule when hovering and make the mouse cursor a pointer to indicate the chart is interactable.</td>
+        </tr>
+        <tr>
             <td>padding</td>
             <td>number</td>
             <td>–</td>
