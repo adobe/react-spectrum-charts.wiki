@@ -159,6 +159,12 @@ If you only have one series in your data, both the `type` and `color` props can 
             <td>Bar name. Useful for if you need to traverse the chart object to find this bar.</td>
         </tr>
         <tr>
+            <td>onClick</td>
+            <td>(item: Datum) => void</td>
+            <td>-</td>
+            <td>A callback function that will be called when the user clicks on a bar segment. Providing this prop will make the mouse cursor a pointer to indicate the chart is interactable.</td>
+        </tr>
+        <tr>
             <td>opacity</td>
             <td>string | {value: number}</td>
             <td>{value: 1}</td>
