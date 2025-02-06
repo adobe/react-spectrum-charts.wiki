@@ -140,6 +140,12 @@ If you only have one series in your data, both the `type` and `color` props can 
             <td>'category'</td>
             <td>The key in the data that is used for the categories of the bar.</td>
         </tr>
+        <tr>
+            <td>dimensionDataType</td>
+            <td>string</td>
+            <td>-</td>
+            <td>The key's data type in the data utilized for the bar categories.</td>
+        </tr>
          <tr>
             <td>groupedPadding</td>
             <td>number (0-1)</td>
