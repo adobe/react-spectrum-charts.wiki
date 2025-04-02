@@ -37,6 +37,10 @@ const data = [
 </Chart>
 ```
 
+### Tooltip Anchoring
+By default, tooltips will follow the cursor when hovering over the relevant mark. 
+It's possible to anchor the position of the tooltip relative to the mark. The properties to control this, `tooltipAnchor` and `tooltipPlacement`, are available on the [Chart](https://github.com/adobe/react-spectrum-charts/wiki/Chart-API#props) component. This is to ensure placement behavior is consistent for all tooltips on the chart.
+
 ## Props
 
 <table>
