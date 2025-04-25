@@ -19,6 +19,12 @@ The `Legend` component is used to display a legend for the visualization.
   </thead>
   <tbody>
     <tr>
+      <td>children</td>
+      <td>ChartPopover</td>
+      <td>–</td>
+      <td>ChartPopover enables you to trigger a popover on legend entry click. The name of the selected legend entry is provided in the datum as `datum.value`.</td>
+    </tr>
+    <tr>
       <td>color</td>
       <td>string | {value: Color}</td>
       <td>–</td>
