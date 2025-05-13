@@ -45,7 +45,7 @@ The `Axis` component is used to display the axis, axis labels and grid marks. An
         </tr>
         <tr>
             <td>granularity</td>
-            <td>'minute' | 'hour' | 'day' | 'week' | 'month' | 'quarter'</td>
+            <td>'minute' | 'hour' | 'day' | 'week' | 'month' | 'quarter' | 'year'</td>
             <td>'day'</td>
             <td>Defines the granularity for axis labels. This is only valid for time trended charts.</td>
         </tr>
