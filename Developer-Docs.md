@@ -239,9 +239,9 @@ Now that the new feature is implemented and tested, it's time to submit a PR.
 
 # Linking your local react-spectrum-charts package to another local package.
 
-There are a number of ways to do this. Yarn link is a common solution. Here are the steps to link using [yalc](https://github.com/wclr/yalc):
-1. Install yalc globally. `yarn global add yalc`
-2. In the react-spectrum-charts project directory, run `yalc publish`.
-3. In the project that you would like to run the local version of react-spectrum-charts in, run `yalc add` with the react-spectrum-charts package name.
-4. When you make changes in react-spectrum-charts, run `yalc publish` in the react-spectrum-charts directory. Then, run `yalc update` in your project directory.
+There are a number of ways to do this. Yarn link is a common solution. Here are the steps to link using [yarn link](https://classic.yarnpkg.com/lang/en/docs/cli/link/):
+1. In the react-spectrum-charts project directory, run `yarn link:all`.
+3. In the project that you would like to run the local version of react-spectrum-charts in, run `yarn link @adobe/react-spectrum-charts` followed by a `yarn install`
+4. When you make changes in react-spectrum-charts, run `yarn link-all` again in the react-spectrum-charts directory. Then, run `yarn install` in your project directory.
+5. To unlink, in the react-spectrum-charts project directory, run `yarn unlink:all`. You could also unlink from your project directory by running `yarn unlink @adobe/react-spectrum-charts`
 
